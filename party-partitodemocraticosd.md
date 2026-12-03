@@ -10,7 +10,15 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 20.5% | 18.8–22.3% | 18.4–22.8% | 17.9–23.3% | 17.1–24.3% |
+| N/A | [Poll Average](average.html) | 20.4% | 18.7–22.1% | 18.2–22.6% | 17.8–23.1% | 16.9–24.1% |
+| [25–30 November 2026](2026-11-30-SWG.html) | SWG <br> La7 | 20.3% | 18.9–21.9% | 18.5–22.3% | 18.2–22.7% | 17.5–23.5% |
+| [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 20.7% | 19.4–22.0% | 19.1–22.4% | 18.8–22.7% | 18.2–23.4% |
+| [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico | 20.1% | 19.3–20.9% | 19.1–21.2% | 18.9–21.4% | 18.5–21.8% |
+| [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera | 19.5% | 18.0–21.2% | 17.5–21.7% | 17.2–22.1% | 16.4–22.9% |
+| [25 November 2026](2026-11-25-Piepoli.html) | Piepoli | 20.0% | 17.8–22.5% | 17.2–23.1% | 16.7–23.7% | 15.7–25.0% |
+| [18–25 November 2026](2026-11-25-Ipsos.html) | Ipsos <br> Corriere della Sera | 19.5% | N/A | N/A | N/A | N/A |
+| [24–25 November 2026](2026-11-25-Eumetra.html) | Eumetra <br> La7 | 20.6% | 18.9–22.6% | 18.4–23.1% | 18.0–23.6% | 17.1–24.5% |
+| [18–24 November 2026](2026-11-24-Lab21.html) | Lab21 <br> Il Riformista | 20.0% | 18.5–21.7% | 18.0–22.2% | 17.7–22.6% | 16.9–23.4% |
 | [18–23 November 2026](2026-11-23-SWG.html) | SWG <br> La7 | 20.5% | 19.1–22.1% | 18.7–22.5% | 18.3–22.9% | 17.6–23.6% |
 | [20–23 November 2026](2026-11-23-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 20.6% | 18.9–22.5% | 18.4–23.1% | 17.9–23.5% | 17.1–24.5% |
 | [18–19 November 2026](2026-11-19-TermometroPolitico.html) | Termometro Politico | 20.5% | 19.6–21.4% | 19.4–21.7% | 19.2–21.9% | 18.8–22.3% |
@@ -301,7 +309,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [15–16 December 2025](2025-12-16-BiDiMedia.html) | BiDiMedia | 22.4% | N/A | N/A | N/A | N/A |
 | [10–15 December 2025](2025-12-15-SWG.html) | SWG <br> La7 | 22.3% | N/A | N/A | N/A | N/A |
 | [15 December 2025](2025-12-15-Piepoli.html) | Piepoli | 21.6% | N/A | N/A | N/A | N/A |
-| [15 December 2025](2025-12-15-Ipsos.html) | Ipsos | 21.0% | N/A | N/A | N/A | N/A |
+| [15 December 2025](2025-12-15-Ipsos.html) | Ipsos | 21.2% | N/A | N/A | N/A | N/A |
 | [1–12 December 2025](2025-12-12-EMG.html) | EMG | 21.4% | N/A | N/A | N/A | N/A |
 | [9–11 December 2025](2025-12-11-TermometroPolitico.html) | Termometro Politico | 22.1% | N/A | N/A | N/A | N/A |
 | [10–11 December 2025](2025-12-11-Tecnè.html) | Tecnè <br> Agenzia Dire | 21.7% | N/A | N/A | N/A | N/A |
@@ -672,18 +680,17 @@ The following table shows the probability mass function per percentage block of 
 | 12.5–13.5% | 0% | 100% |  |
 | 13.5–14.5% | 0% | 100% |  |
 | 14.5–15.5% | 0% | 100% |  |
-| 15.5–16.5% | 0.1% | 100% |  |
-| 16.5–17.5% | 1.1% | 99.9% |  |
-| 17.5–18.5% | 5% | 98.8% |  |
-| 18.5–19.5% | 16% | 93% |  |
-| 19.5–20.5% | 28% | 77% |  |
-| 20.5–21.5% | 28% | 49% | Median |
-| 21.5–22.5% | 15% | 21% |  |
-| 22.5–23.5% | 5% | 7% |  |
-| 23.5–24.5% | 1.4% | 2% |  |
-| 24.5–25.5% | 0.3% | 0.3% |  |
-| 25.5–26.5% | 0.1% | 0.1% |  |
-| 26.5–27.5% | 0% | 0% |  |
+| 15.5–16.5% | 0.2% | 100% |  |
+| 16.5–17.5% | 1.4% | 99.7% |  |
+| 17.5–18.5% | 6% | 98% |  |
+| 18.5–19.5% | 18% | 92% |  |
+| 19.5–20.5% | 30% | 75% | Median |
+| 20.5–21.5% | 26% | 44% |  |
+| 21.5–22.5% | 13% | 19% |  |
+| 22.5–23.5% | 4% | 5% |  |
+| 23.5–24.5% | 1.0% | 1.2% |  |
+| 24.5–25.5% | 0.2% | 0.2% |  |
+| 25.5–26.5% | 0% | 0% |  |
 
 
 ## Seats
@@ -694,7 +701,15 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 17 | 16–19 | 15–19 | 15–20 | 14–21 |
+| N/A | [Poll Average](average.html) | 17 | 15–19 | 15–19 | 15–20 | 14–21 |
+| [25–30 November 2026](2026-11-30-SWG.html) | SWG <br> La7 | 19 | 16–19 | 16–19 | 16–19 | 15–20 |
+| [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 17 | 16–19 | 15–19 | 15–19 | 15–20 |
+| [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico | 16 | 16–17 | 16–17 | 16–17 | 15–18 |
+| [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera | 16 | 15–19 | 15–19 | 14–19 | 13–20 |
+| [25 November 2026](2026-11-25-Piepoli.html) | Piepoli | 17 | 16–18 | 15–20 | 15–20 | 14–21 |
+| [18–25 November 2026](2026-11-25-Ipsos.html) | Ipsos <br> Corriere della Sera |  |  |  |  |  |
+| [24–25 November 2026](2026-11-25-Eumetra.html) | Eumetra <br> La7 | 16 | 15–17 | 15–18 | 14–19 | 14–19 |
+| [18–24 November 2026](2026-11-24-Lab21.html) | Lab21 <br> Il Riformista | 15 | 15–19 | 15–19 | 14–19 | 14–20 |
 | [18–23 November 2026](2026-11-23-SWG.html) | SWG <br> La7 | 16 | 16 | 16–17 | 16–18 | 15–19 |
 | [20–23 November 2026](2026-11-23-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 17 | 15–18 | 15–19 | 15–19 | 14–20 |
 | [18–19 November 2026](2026-11-19-TermometroPolitico.html) | Termometro Politico | 17 | 16–17 | 16–18 | 16–18 | 15–19 |
@@ -1355,16 +1370,16 @@ The following table shows the probability mass function per seat for the [poll a
 | 10 | 0% | 100% |  |
 | 11 | 0% | 100% |  |
 | 12 | 0% | 100% |  |
-| 13 | 0.1% | 100% |  |
-| 14 | 1.0% | 99.9% |  |
-| 15 | 7% | 98.9% |  |
-| 16 | 38% | 92% |  |
-| 17 | 24% | 54% | Median |
-| 18 | 18% | 30% |  |
-| 19 | 8% | 12% |  |
-| 20 | 3% | 4% |  |
-| 21 | 1.3% | 2% |  |
-| 22 | 0.2% | 0.2% |  |
+| 13 | 0.2% | 100% |  |
+| 14 | 1.5% | 99.8% |  |
+| 15 | 9% | 98% |  |
+| 16 | 32% | 90% |  |
+| 17 | 26% | 58% | Median |
+| 18 | 15% | 32% |  |
+| 19 | 14% | 17% |  |
+| 20 | 2% | 3% |  |
+| 21 | 1.0% | 1.1% |  |
+| 22 | 0.1% | 0.2% |  |
 | 23 | 0% | 0% |  |
 
 
