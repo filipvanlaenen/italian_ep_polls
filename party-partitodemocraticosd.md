@@ -702,10 +702,10 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 17 | 15–19 | 15–19 | 15–20 | 14–21 |
-| [25–30 November 2026](2026-11-30-SWG.html) | SWG <br> La7 | 19 | 16–19 | 16–19 | 16–19 | 15–20 |
-| [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 17 | 16–19 | 15–19 | 15–19 | 15–20 |
+| [25–30 November 2026](2026-11-30-SWG.html) | SWG <br> La7 | 18 | 16–19 | 16–19 | 16–20 | 15–20 |
+| [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 17 | 15–18 | 15–19 | 15–19 | 15–20 |
 | [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico | 16 | 16–17 | 16–17 | 16–17 | 15–18 |
-| [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera | 16 | 15–19 | 15–19 | 14–19 | 13–20 |
+| [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera | 16 | 15–19 | 14–19 | 14–19 | 13–19 |
 | [25 November 2026](2026-11-25-Piepoli.html) | Piepoli | 17 | 16–18 | 15–20 | 15–20 | 14–21 |
 | [18–25 November 2026](2026-11-25-Ipsos.html) | Ipsos <br> Corriere della Sera |  |  |  |  |  |
 | [24–25 November 2026](2026-11-25-Eumetra.html) | Eumetra <br> La7 | 16 | 15–17 | 15–18 | 14–19 | 14–19 |
@@ -1371,12 +1371,12 @@ The following table shows the probability mass function per seat for the [poll a
 | 11 | 0% | 100% |  |
 | 12 | 0% | 100% |  |
 | 13 | 0.2% | 100% |  |
-| 14 | 1.5% | 99.8% |  |
+| 14 | 2% | 99.8% |  |
 | 15 | 9% | 98% |  |
-| 16 | 32% | 90% |  |
-| 17 | 26% | 58% | Median |
-| 18 | 15% | 32% |  |
-| 19 | 14% | 17% |  |
+| 16 | 29% | 89% |  |
+| 17 | 30% | 60% | Median |
+| 18 | 15% | 30% |  |
+| 19 | 13% | 16% |  |
 | 20 | 2% | 3% |  |
 | 21 | 1.0% | 1.1% |  |
 | 22 | 0.1% | 0.2% |  |

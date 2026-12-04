@@ -686,10 +686,10 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 5 | 4–6 | 4–7 | 0–7 | 0–8 |
-| [25–30 November 2026](2026-11-30-SWG.html) | SWG <br> La7 | 6 | 4–6 | 4–6 | 4–6 | 4–6 |
-| [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 4 | 0–5 | 0–5 | 0–5 | 0–5 |
-| [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico | 4 | 4 | 4–5 | 4–5 | 4–5 |
+| N/A | [Poll Average](average.html) | 5 | 4–6 | 4–7 | 3–7 | 0–8 |
+| [25–30 November 2026](2026-11-30-SWG.html) | SWG <br> La7 | 5 | 4–6 | 4–6 | 4–6 | 4–6 |
+| [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 4 | 0–4 | 0–5 | 0–5 | 0–5 |
+| [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico | 4 | 4–5 | 4–5 | 4–5 | 4–5 |
 | [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera | 4 | 4–5 | 3–5 | 0–6 | 0–7 |
 | [25 November 2026](2026-11-25-Piepoli.html) | Piepoli | 5 | 4–5 | 0–6 | 0–7 | 0–7 |
 | [18–25 November 2026](2026-11-25-Ipsos.html) | Ipsos <br> Corriere della Sera |  |  |  |  |  |
@@ -1342,13 +1342,13 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 3% | 100% | Last Result |
-| 1 | 0% | 97% |  |
-| 2 | 0% | 97% |  |
-| 3 | 0.8% | 97% |  |
-| 4 | 36% | 97% |  |
-| 5 | 38% | 61% | Median |
-| 6 | 15% | 23% |  |
+| 0 | 2% | 100% | Last Result |
+| 1 | 0% | 98% |  |
+| 2 | 0% | 98% |  |
+| 3 | 0.9% | 98% |  |
+| 4 | 35% | 97% |  |
+| 5 | 39% | 62% | Median |
+| 6 | 14% | 22% |  |
 | 7 | 8% | 9% |  |
 | 8 | 1.0% | 1.0% |  |
 | 9 | 0% | 0% |  |

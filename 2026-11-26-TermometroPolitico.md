@@ -38,17 +38,17 @@
 |:-----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | <a href="#fratelli-d’italia-(ecr)">Fratelli d’Italia (ECR)</a> | 0 | 22 | 22–23 |22–23 |22–23 |21–24 |
 | <a href="#partito-democratico-(s&d)">Partito Democratico (S&D)</a> | 0 | 16 | 16–17 |16–17 |16–17 |15–18 |
-| <a href="#movimento-5-stelle-(gue/ngl)">Movimento 5 Stelle (GUE/NGL)</a> | 0 | 10 | 9–10 |9–11 |9–11 |9–11 |
-| <a href="#forza-italia-(epp)">Forza Italia (EPP)</a> | 0 | 5 | 5 |5–6 |5–6 |4–6 |
-| <a href="#futuro-nazionale-(esn)">Futuro Nazionale (ESN)</a> | 0 | 5 | 5 |5 |4–5 |4–5 |
-| <a href="#lega-nord-(pfe)">Lega Nord (PfE)</a> | 0 | 4 | 4 |4–5 |4–5 |4–5 |
-| <a href="#europa-verde-(greens/efa)">Europa Verde (Greens/EFA)</a> | 0 | 3 | 3 |3 |2–3 |2–4 |
+| <a href="#movimento-5-stelle-(gue/ngl)">Movimento 5 Stelle (GUE/NGL)</a> | 0 | 10 | 9–10 |9–10 |9–11 |9–11 |
+| <a href="#forza-italia-(epp)">Forza Italia (EPP)</a> | 0 | 5 | 5 |4–6 |4–6 |4–6 |
+| <a href="#futuro-nazionale-(esn)">Futuro Nazionale (ESN)</a> | 0 | 5 | 5 |4–5 |4–6 |4–6 |
+| <a href="#lega-nord-(pfe)">Lega Nord (PfE)</a> | 0 | 4 | 4–5 |4–5 |4–5 |4–5 |
+| <a href="#europa-verde-(greens/efa)">Europa Verde (Greens/EFA)</a> | 0 | 3 | 3 |3–4 |2–4 |2–4 |
 | <a href="#azione-(re)">Azione (RE)</a> | 0 | 0 | 0 |0 |0 |0 |
 | <a href="#italia-viva-(re)">Italia Viva (RE)</a> | 0 | 0 | 0 |0 |0 |0 |
-| <a href="#sinistra-italiana-(gue/ngl)">Sinistra Italiana (GUE/NGL)</a> | 0 | 2 | 2–3 |2–3 |2–3 |1–3 |
+| <a href="#sinistra-italiana-(gue/ngl)">Sinistra Italiana (GUE/NGL)</a> | 0 | 2 | 2–3 |2–3 |1–3 |1–3 |
 | <a href="#più-europa-(re)">Più Europa (RE)</a> | 0 | 0 | 0 |0 |0 |0 |
 | <a href="#noi-moderati-(epp)">Noi Moderati (EPP)</a> | 0 | 0 | 0 |0 |0 |0 |
-| <a href="#partito-progressista-(*)">Partito Progressista (*)</a> | 0 | 0 | 0 |0 |0 |0–1 |
+| <a href="#partito-progressista-(*)">Partito Progressista (*)</a> | 0 | 0 | 0 |0 |0 |0 |
 
 ### Fratelli d’Italia (ECR)
 
@@ -80,8 +80,8 @@
 | 19 | 0% | 100% |  |
 | 20 | 0% | 100% |  |
 | 21 | 2% | 100% |  |
-| 22 | 55% | 98% | Median |
-| 23 | 40% | 42% |  |
+| 22 | 60% | 98% | Median |
+| 23 | 36% | 38% |  |
 | 24 | 2% | 2% |  |
 | 25 | 0% | 0% |  |
 
@@ -109,8 +109,8 @@
 | 13 | 0% | 100% |  |
 | 14 | 0% | 100% |  |
 | 15 | 2% | 100% |  |
-| 16 | 68% | 98% | Median |
-| 17 | 28% | 30% |  |
+| 16 | 63% | 98% | Median |
+| 17 | 33% | 35% |  |
 | 18 | 2% | 2% |  |
 | 19 | 0% | 0% |  |
 
@@ -131,9 +131,9 @@
 | 6 | 0% | 100% |  |
 | 7 | 0% | 100% |  |
 | 8 | 0% | 100% |  |
-| 9 | 25% | 100% |  |
-| 10 | 70% | 75% | Median |
-| 11 | 5% | 5% |  |
+| 9 | 20% | 100% |  |
+| 10 | 75% | 80% | Median |
+| 11 | 4% | 4% |  |
 | 12 | 0% | 0% |  |
 
 ### Forza Italia (EPP)
@@ -148,9 +148,9 @@
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
-| 4 | 0.9% | 100% |  |
-| 5 | 91% | 99.1% | Median |
-| 6 | 8% | 8% |  |
+| 4 | 6% | 100% |  |
+| 5 | 87% | 94% | Median |
+| 6 | 7% | 7% |  |
 | 7 | 0% | 0% |  |
 
 ### Futuro Nazionale (ESN)
@@ -165,9 +165,9 @@
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
-| 4 | 4% | 100% |  |
-| 5 | 95% | 96% | Median |
-| 6 | 0.4% | 0.4% |  |
+| 4 | 7% | 100% |  |
+| 5 | 91% | 93% | Median |
+| 6 | 3% | 3% |  |
 | 7 | 0% | 0% |  |
 
 ### Lega Nord (PfE)
@@ -182,8 +182,8 @@
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
-| 4 | 91% | 100% | Median |
-| 5 | 9% | 9% |  |
+| 4 | 77% | 100% | Median |
+| 5 | 23% | 23% |  |
 | 6 | 0% | 0% |  |
 
 ### Europa Verde (Greens/EFA)
@@ -197,8 +197,8 @@
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
 | 2 | 4% | 100% |  |
-| 3 | 95% | 96% | Median |
-| 4 | 1.1% | 1.1% |  |
+| 3 | 91% | 96% | Median |
+| 4 | 6% | 6% |  |
 | 5 | 0% | 0% |  |
 
 ### Azione (RE)
@@ -230,9 +230,9 @@
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
-| 1 | 1.5% | 100% |  |
-| 2 | 49% | 98.5% | Median |
-| 3 | 50% | 50% |  |
+| 1 | 5% | 100% |  |
+| 2 | 62% | 95% | Median |
+| 3 | 33% | 33% |  |
 | 4 | 0% | 0% |  |
 
 ### Più Europa (RE)
@@ -263,8 +263,8 @@
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 99.4% | 100% | Last Result, Median |
-| 1 | 0.6% | 0.6% |  |
+| 0 | 99.6% | 100% | Last Result, Median |
+| 1 | 0.4% | 0.4% |  |
 | 2 | 0% | 0% |  |
 
 
@@ -276,8 +276,8 @@
 
 | Coalition | Last Result | Median | Majority? | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:---------:|:-----------:|:------:|:---------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Futuro Nazionale (ESN) | 0 | 5 | 0% | 5 | 5 | 4–5 | 4–5 |
-| Lega Nord (PfE) | 0 | 4 | 0% | 4 | 4–5 | 4–5 | 4–5 |
+| Futuro Nazionale (ESN) | 0 | 5 | 0% | 5 | 4–5 | 4–6 | 4–6 |
+| Lega Nord (PfE) | 0 | 4 | 0% | 4–5 | 4–5 | 4–5 | 4–5 |
 
 ### Futuro Nazionale (ESN)
 
@@ -289,9 +289,9 @@
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
-| 4 | 4% | 100% |  |
-| 5 | 95% | 96% | Median |
-| 6 | 0.4% | 0.4% |  |
+| 4 | 7% | 100% |  |
+| 5 | 91% | 93% | Median |
+| 6 | 3% | 3% |  |
 | 7 | 0% | 0% |  |
 
 ### Lega Nord (PfE)
@@ -304,8 +304,8 @@
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
-| 4 | 91% | 100% | Median |
-| 5 | 9% | 9% |  |
+| 4 | 77% | 100% | Median |
+| 5 | 23% | 23% |  |
 | 6 | 0% | 0% |  |
 
 
@@ -320,6 +320,6 @@
 ### Calculations
 
 + **Sample size:** 4100
-+ **Simulations done:** 1,048,576
-+ **Error estimate:** 1.77%
++ **Simulations done:** 2,097,152
++ **Error estimate:** 0.76%
 

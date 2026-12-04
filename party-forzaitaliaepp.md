@@ -688,10 +688,10 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 5 | 4–6 | 4–6 | 3–7 | 3–7 |
-| [25–30 November 2026](2026-11-30-SWG.html) | SWG <br> La7 | 5 | 4–6 | 4–7 | 4–7 | 4–8 |
+| [25–30 November 2026](2026-11-30-SWG.html) | SWG <br> La7 | 5 | 4–6 | 4–6 | 4–7 | 4–8 |
 | [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 5 | 4–6 | 4–6 | 4–6 | 4–6 |
-| [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico | 5 | 5 | 5–6 | 5–6 | 4–6 |
-| [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera | 4 | 3–6 | 3–6 | 3–6 | 3–6 |
+| [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico | 5 | 5 | 4–6 | 4–6 | 4–6 |
+| [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera | 5 | 3–6 | 3–6 | 3–6 | 3–6 |
 | [25 November 2026](2026-11-25-Piepoli.html) | Piepoli | 5 | 4–5 | 4–6 | 4–7 | 4–8 |
 | [18–25 November 2026](2026-11-25-Ipsos.html) | Ipsos <br> Corriere della Sera |  |  |  |  |  |
 | [24–25 November 2026](2026-11-25-Eumetra.html) | Eumetra <br> La7 | 5 | 4–6 | 4–6 | 4–7 | 3–7 |
@@ -1346,12 +1346,12 @@ The following table shows the probability mass function per seat for the [poll a
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
-| 3 | 4% | 100% |  |
-| 4 | 19% | 96% |  |
-| 5 | 53% | 77% | Median |
-| 6 | 20% | 24% |  |
+| 3 | 3% | 100% |  |
+| 4 | 21% | 97% |  |
+| 5 | 52% | 76% | Median |
+| 6 | 21% | 24% |  |
 | 7 | 3% | 4% |  |
-| 8 | 0.4% | 0.5% |  |
+| 8 | 0.4% | 0.4% |  |
 | 9 | 0% | 0% |  |
 
 

@@ -688,9 +688,9 @@ Last result: **0** seats (General Election of 9 June 2024)
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 5 | 4–7 | 4–7 | 4–8 | 4–8 |
 | [25–30 November 2026](2026-11-30-SWG.html) | SWG <br> La7 | 5 | 5–6 | 5–6 | 5–6 | 4–7 |
-| [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 5 | 5–7 | 4–7 | 4–7 | 4–7 |
-| [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico | 5 | 5 | 5 | 4–5 | 4–5 |
-| [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera | 7 | 6–8 | 6–8 | 6–8 | 5–8 |
+| [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 5 | 5–6 | 4–6 | 4–7 | 4–7 |
+| [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico | 5 | 5 | 4–5 | 4–6 | 4–6 |
+| [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera | 7 | 6–8 | 6–8 | 5–8 | 5–9 |
 | [25 November 2026](2026-11-25-Piepoli.html) | Piepoli | 6 | 5–6 | 4–6 | 4–7 | 0–7 |
 | [18–25 November 2026](2026-11-25-Ipsos.html) | Ipsos <br> Corriere della Sera |  |  |  |  |  |
 | [24–25 November 2026](2026-11-25-Eumetra.html) | Eumetra <br> La7 | 5 | 4–5 | 4–6 | 4–6 | 3–7 |
@@ -1342,15 +1342,16 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 0.4% | 100% | Last Result |
-| 1 | 0% | 99.6% |  |
-| 2 | 0% | 99.6% |  |
-| 3 | 0.1% | 99.6% |  |
-| 4 | 10% | 99.5% |  |
+| 0 | 0.3% | 100% | Last Result |
+| 1 | 0% | 99.7% |  |
+| 2 | 0% | 99.7% |  |
+| 3 | 0.1% | 99.7% |  |
+| 4 | 10% | 99.6% |  |
 | 5 | 50% | 89% | Median |
-| 6 | 24% | 40% |  |
+| 6 | 24% | 39% |  |
 | 7 | 12% | 15% |  |
-| 8 | 4% | 4% |  |
-| 9 | 0% | 0% |  |
+| 8 | 3% | 3% |  |
+| 9 | 0.1% | 0.1% |  |
+| 10 | 0% | 0% |  |
 
 

@@ -711,10 +711,10 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 23 | 21–25 | 20–26 | 20–26 | 19–27 |
-| [25–30 November 2026](2026-11-30-SWG.html) | SWG <br> La7 | 24 | 24–26 | 24–26 | 23–26 | 22–27 |
-| [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 22 | 21–23 | 20–24 | 20–24 | 19–25 |
+| [25–30 November 2026](2026-11-30-SWG.html) | SWG <br> La7 | 24 | 24–26 | 23–26 | 21–26 | 20–27 |
+| [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 22 | 21–24 | 21–24 | 20–24 | 19–25 |
 | [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico | 22 | 22–23 | 22–23 | 22–23 | 21–24 |
-| [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera | 24 | 20–24 | 20–24 | 20–25 | 19–27 |
+| [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera | 23 | 20–24 | 20–24 | 19–24 | 18–26 |
 | [25 November 2026](2026-11-25-Piepoli.html) | Piepoli | 23 | 23–27 | 23–27 | 22–27 | 20–29 |
 | [18–25 November 2026](2026-11-25-Ipsos.html) | Ipsos <br> Corriere della Sera |  |  |  |  |  |
 | [24–25 November 2026](2026-11-25-Eumetra.html) | Eumetra <br> La7 | 21 | 21–24 | 21–24 | 21–25 | 19–26 |
@@ -1384,16 +1384,16 @@ The following table shows the probability mass function per seat for the [poll a
 | 15 | 0% | 100% |  |
 | 16 | 0% | 100% |  |
 | 17 | 0% | 100% |  |
-| 18 | 0.2% | 100% |  |
-| 19 | 2% | 99.8% |  |
-| 20 | 4% | 98% |  |
-| 21 | 18% | 95% |  |
-| 22 | 22% | 77% |  |
-| 23 | 22% | 54% | Median |
-| 24 | 20% | 32% |  |
-| 25 | 6% | 13% |  |
-| 26 | 6% | 7% |  |
-| 27 | 1.2% | 2% |  |
+| 18 | 0.3% | 100% |  |
+| 19 | 2% | 99.7% |  |
+| 20 | 3% | 98% |  |
+| 21 | 17% | 95% |  |
+| 22 | 23% | 78% |  |
+| 23 | 23% | 54% | Median |
+| 24 | 18% | 32% |  |
+| 25 | 7% | 13% |  |
+| 26 | 5% | 6% |  |
+| 27 | 1.2% | 1.5% |  |
 | 28 | 0.1% | 0.3% |  |
 | 29 | 0.2% | 0.2% |  |
 | 30 | 0% | 0% |  |
