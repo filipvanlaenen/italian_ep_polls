@@ -280,7 +280,6 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [28 January–2 February 2026](2026-02-02-SWG.html) | SWG <br> La7 | 31.3% | N/A | N/A | N/A | N/A |
 | [22–30 January 2026](2026-01-30-Winpoll.html) | Winpoll | 29.6% | N/A | N/A | N/A | N/A |
 | [27–29 January 2026](2026-01-29-TermometroPolitico.html) | Termometro Politico | 30.3% | N/A | N/A | N/A | N/A |
-| [26–29 January 2026](2026-01-29-Ipsos.html) | Ipsos <br> Corriere della Sera | 29.4% | N/A | N/A | N/A | N/A |
 | [20–27 January 2026](2026-01-27-Ixè.html) | Ixè | 29.1% | N/A | N/A | N/A | N/A |
 | [26–27 January 2026](2026-01-27-EMG.html) | EMG | 28.0% | N/A | N/A | N/A | N/A |
 | [21–26 January 2026](2026-01-26-SWG.html) | SWG <br> La7 | 31.2% | N/A | N/A | N/A | N/A |
@@ -715,10 +714,10 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 22 | 21–24 | 21–24 | 20–24 | 19–25 |
 | [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico | 22 | 22–23 | 22–23 | 22–23 | 21–24 |
 | [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera | 23 | 20–24 | 20–24 | 19–24 | 18–26 |
-| [25 November 2026](2026-11-25-Piepoli.html) | Piepoli | 23 | 23–27 | 23–27 | 22–27 | 20–29 |
+| [25 November 2026](2026-11-25-Piepoli.html) | Piepoli | 23 | 23–27 | 22–27 | 21–28 | 20–30 |
 | [18–25 November 2026](2026-11-25-Ipsos.html) | Ipsos <br> Corriere della Sera |  |  |  |  |  |
-| [24–25 November 2026](2026-11-25-Eumetra.html) | Eumetra <br> La7 | 21 | 21–24 | 21–24 | 21–25 | 19–26 |
-| [18–24 November 2026](2026-11-24-Lab21.html) | Lab21 <br> Il Riformista | 24 | 22–25 | 22–26 | 22–26 | 21–27 |
+| [24–25 November 2026](2026-11-25-Eumetra.html) | Eumetra <br> La7 | 23 | 21–25 | 21–25 | 20–25 | 19–26 |
+| [18–24 November 2026](2026-11-24-Lab21.html) | Lab21 <br> Il Riformista | 24 | 22–25 | 22–26 | 21–26 | 21–27 |
 | [18–23 November 2026](2026-11-23-SWG.html) | SWG <br> La7 | 25 | 25 | 24–25 | 23–25 | 22–27 |
 | [20–23 November 2026](2026-11-23-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 22 | 20–24 | 20–24 | 20–24 | 19–25 |
 | [18–19 November 2026](2026-11-19-TermometroPolitico.html) | Termometro Politico | 23 | 22–24 | 22–24 | 22–25 | 21–25 |
@@ -980,7 +979,6 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [28 January–2 February 2026](2026-02-02-SWG.html) | SWG <br> La7 |  |  |  |  |  |
 | [22–30 January 2026](2026-01-30-Winpoll.html) | Winpoll |  |  |  |  |  |
 | [27–29 January 2026](2026-01-29-TermometroPolitico.html) | Termometro Politico |  |  |  |  |  |
-| [26–29 January 2026](2026-01-29-Ipsos.html) | Ipsos <br> Corriere della Sera |  |  |  |  |  |
 | [20–27 January 2026](2026-01-27-Ixè.html) | Ixè |  |  |  |  |  |
 | [26–27 January 2026](2026-01-27-EMG.html) | EMG |  |  |  |  |  |
 | [21–26 January 2026](2026-01-26-SWG.html) | SWG <br> La7 |  |  |  |  |  |
@@ -1387,15 +1385,16 @@ The following table shows the probability mass function per seat for the [poll a
 | 18 | 0.3% | 100% |  |
 | 19 | 2% | 99.7% |  |
 | 20 | 3% | 98% |  |
-| 21 | 17% | 95% |  |
-| 22 | 23% | 78% |  |
-| 23 | 23% | 54% | Median |
-| 24 | 18% | 32% |  |
-| 25 | 7% | 13% |  |
+| 21 | 16% | 95% |  |
+| 22 | 23% | 79% |  |
+| 23 | 21% | 56% | Median |
+| 24 | 19% | 35% |  |
+| 25 | 10% | 16% |  |
 | 26 | 5% | 6% |  |
-| 27 | 1.2% | 1.5% |  |
-| 28 | 0.1% | 0.3% |  |
+| 27 | 1.2% | 2% |  |
+| 28 | 0.2% | 0.4% |  |
 | 29 | 0.2% | 0.2% |  |
-| 30 | 0% | 0% |  |
+| 30 | 0.1% | 0.1% |  |
+| 31 | 0% | 0% |  |
 
 
