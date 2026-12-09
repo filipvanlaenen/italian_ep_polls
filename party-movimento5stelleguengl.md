@@ -704,7 +704,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | N/A | [Poll Average](average.html) | 11 | 10–13 | 10–13 | 9–14 | 8–15 |
 | [2–4 December 2026](2026-12-04-TermometroPolitico.html) | Termometro Politico | 10 | 9–10 | 9–10 | 9–11 | 9–11 |
 | [1 December 2026](2026-12-01-Piepoli.html) | Piepoli <br> RaiNews24 | 12 | 10–13 | 10–15 | 9–15 | 8–15 |
-| [25 November–1 December 2026](2026-12-01-Lab21.html) | Lab21 <br> Il Riformista | 11 | 11–12 | 11–12 | 11–12 | 10–13 |
+| [25 November–1 December 2026](2026-12-01-Lab21.html) | Lab21 <br> Il Riformista | 11 | 11–12 | 11–12 | 10–12 | 10–13 |
 | [30 November–1 December 2026](2026-12-01-EMG.html) | EMG | 11 | 10–12 | 9–12 | 9–12 | 9–13 |
 | [25–30 November 2026](2026-11-30-SWG.html) | SWG <br> La7 | 11 | 10–13 | 10–13 | 9–13 | 9–13 |
 | [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 11 | 10–12 | 10–13 | 10–13 | 9–13 |

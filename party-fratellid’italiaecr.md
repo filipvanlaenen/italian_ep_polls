@@ -719,7 +719,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | N/A | [Poll Average](average.html) | 23 | 21–25 | 20–25 | 20–26 | 19–28 |
 | [2–4 December 2026](2026-12-04-TermometroPolitico.html) | Termometro Politico | 23 | 23–24 | 23–24 | 22–24 | 21–24 |
 | [1 December 2026](2026-12-01-Piepoli.html) | Piepoli <br> RaiNews24 | 24 | 21–26 | 21–27 | 21–28 | 21–30 |
-| [25 November–1 December 2026](2026-12-01-Lab21.html) | Lab21 <br> Il Riformista | 24 | 23–24 | 23–28 | 21–28 | 21–28 |
+| [25 November–1 December 2026](2026-12-01-Lab21.html) | Lab21 <br> Il Riformista | 24 | 23–28 | 22–28 | 21–28 | 21–28 |
 | [30 November–1 December 2026](2026-12-01-EMG.html) | EMG | 23 | 21–25 | 20–25 | 20–25 | 20–27 |
 | [25–30 November 2026](2026-11-30-SWG.html) | SWG <br> La7 | 24 | 24–26 | 23–26 | 21–26 | 20–27 |
 | [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 22 | 21–24 | 21–24 | 20–24 | 19–25 |
@@ -1402,11 +1402,11 @@ The following table shows the probability mass function per seat for the [poll a
 | 21 | 13% | 94% |  |
 | 22 | 18% | 81% |  |
 | 23 | 23% | 63% | Median |
-| 24 | 24% | 40% |  |
-| 25 | 12% | 16% |  |
-| 26 | 3% | 4% |  |
-| 27 | 0.5% | 1.3% |  |
-| 28 | 0.7% | 0.8% |  |
+| 24 | 23% | 40% |  |
+| 25 | 12% | 17% |  |
+| 26 | 3% | 5% |  |
+| 27 | 0.6% | 2% |  |
+| 28 | 1.5% | 2% |  |
 | 29 | 0% | 0.1% |  |
 | 30 | 0.1% | 0.1% |  |
 | 31 | 0% | 0% |  |
