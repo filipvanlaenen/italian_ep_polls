@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 5.7% | 4.5–7.0% | 4.3–7.4% | 4.0–7.8% | 3.6–8.5% |
+| N/A | [Poll Average](average.html) | 5.7% | 4.6–7.0% | 4.3–7.5% | 4.0–7.8% | 3.6–8.5% |
+| [2–7 December 2026](2026-12-07-SWG.html) | SWG <br> La7 | 5.8% | 5.0–6.8% | 4.8–7.1% | 4.6–7.3% | 4.3–7.8% |
 | [2–4 December 2026](2026-12-04-TermometroPolitico.html) | Termometro Politico | 5.6% | 5.2–6.1% | 5.0–6.2% | 4.9–6.4% | 4.7–6.6% |
 | [1 December 2026](2026-12-01-Piepoli.html) | Piepoli <br> RaiNews24 | 5.0% | 3.9–6.5% | 3.7–6.9% | 3.4–7.3% | 3.0–8.1% |
 | [25 November–1 December 2026](2026-12-01-Lab21.html) | Lab21 <br> Il Riformista | 6.0% | 5.2–7.1% | 4.9–7.4% | 4.7–7.7% | 4.3–8.2% |
@@ -53,7 +54,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [27–30 October 2026](2026-10-30-BiDiMedia.html) | BiDiMedia | 5.4% | 4.6–6.4% | 4.3–6.7% | 4.2–7.0% | 3.8–7.5% |
 | [27–29 October 2026](2026-10-29-TermometroPolitico.html) | Termometro Politico | 5.6% | 5.1–6.2% | 4.9–6.4% | 4.8–6.5% | 4.5–6.8% |
 | [26–29 October 2026](2026-10-29-Ipsos.html) | Ipsos <br> Corriere della Sera | 5.6% | 4.8–6.6% | 4.5–7.0% | 4.3–7.2% | 4.0–7.7% |
-| [27–28 October 2026](2026-10-28-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 4.9% | 4.1–6.1% | 3.8–6.4% | 3.6–6.7% | 3.3–7.2% |
+| [27–28 October 2026](2026-10-28-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 5.1% | 4.1–6.1% | 3.8–6.4% | 3.6–6.7% | 3.3–7.2% |
 | [27–28 October 2026](2026-10-28-Eumetra.html) | Eumetra | 5.8% | 4.8–7.0% | 4.6–7.3% | 4.3–7.6% | 3.9–8.2% |
 | [21–26 October 2026](2026-10-26-SWG.html) | SWG <br> La7 | 5.4% | 4.7–6.4% | 4.5–6.6% | 4.3–6.9% | 3.9–7.3% |
 | [14–26 October 2026](2026-10-26-Ipsos.html) | Ipsos <br> Associazione Primavera | 5.9% | N/A | N/A | N/A | N/A |
@@ -289,7 +290,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [20–27 January 2026](2026-01-27-Ixè.html) | Ixè | 8.0% | N/A | N/A | N/A | N/A |
 | [26–27 January 2026](2026-01-27-EMG.html) | EMG | 8.4% | N/A | N/A | N/A | N/A |
 | [21–26 January 2026](2026-01-26-SWG.html) | SWG <br> La7 | 8.0% | N/A | N/A | N/A | N/A |
-| [20–22 January 2026](2026-01-22-TermometroPolitico.html) | Termometro Politico | 8.4% | N/A | N/A | N/A | N/A |
+| [19–22 January 2026](2026-01-22-TermometroPolitico.html) | Termometro Politico | 8.4% | N/A | N/A | N/A | N/A |
 | [21–22 January 2026](2026-01-22-Tecnè.html) | Tecnè <br> Agenzia Dire | 8.1% | N/A | N/A | N/A | N/A |
 | [19–22 January 2026](2026-01-22-Ipsos.html) | Ipsos <br> Corriere della Sera | 8.0% | N/A | N/A | N/A | N/A |
 | [20–21 January 2026](2026-01-21-Eumetra.html) | Eumetra <br> La7 | 8.2% | N/A | N/A | N/A | N/A |
@@ -674,10 +675,10 @@ The following table shows the probability mass function per percentage block of 
 | 0.5–1.5% | 0% | 100% |  |
 | 1.5–2.5% | 0% | 100% |  |
 | 2.5–3.5% | 0.5% | 100% |  |
-| 3.5–4.5% | 10% | 99.5% |  |
-| 4.5–5.5% | 34% | 90% |  |
-| 5.5–6.5% | 37% | 56% | Median |
-| 6.5–7.5% | 15% | 19% |  |
+| 3.5–4.5% | 9% | 99.5% |  |
+| 4.5–5.5% | 33% | 90% |  |
+| 5.5–6.5% | 37% | 57% | Median |
+| 6.5–7.5% | 16% | 20% |  |
 | 7.5–8.5% | 4% | 4% |  |
 | 8.5–9.5% | 0.4% | 0.5% |  |
 | 9.5–10.5% | 0% | 0% |  |
@@ -692,6 +693,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 5 | 4–6 | 4–6 | 3–7 | 0–7 |
+| [2–7 December 2026](2026-12-07-SWG.html) | SWG <br> La7 | 4 | 4 | 4–6 | 4–6 | 4–6 |
 | [2–4 December 2026](2026-12-04-TermometroPolitico.html) | Termometro Politico | 5 | 4–5 | 4–5 | 4–5 | 4–5 |
 | [1 December 2026](2026-12-01-Piepoli.html) | Piepoli <br> RaiNews24 | 5 | 4–6 | 3–6 | 0–7 | 0–7 |
 | [25 November–1 December 2026](2026-12-01-Lab21.html) | Lab21 <br> Il Riformista | 6 | 5–6 | 5–6 | 4–7 | 4–7 |
@@ -970,7 +972,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [20–27 January 2026](2026-01-27-Ixè.html) | Ixè |  |  |  |  |  |
 | [26–27 January 2026](2026-01-27-EMG.html) | EMG |  |  |  |  |  |
 | [21–26 January 2026](2026-01-26-SWG.html) | SWG <br> La7 |  |  |  |  |  |
-| [20–22 January 2026](2026-01-22-TermometroPolitico.html) | Termometro Politico |  |  |  |  |  |
+| [19–22 January 2026](2026-01-22-TermometroPolitico.html) | Termometro Politico |  |  |  |  |  |
 | [21–22 January 2026](2026-01-22-Tecnè.html) | Tecnè <br> Agenzia Dire |  |  |  |  |  |
 | [19–22 January 2026](2026-01-22-Ipsos.html) | Ipsos <br> Corriere della Sera |  |  |  |  |  |
 | [20–21 January 2026](2026-01-21-Eumetra.html) | Eumetra <br> La7 |  |  |  |  |  |
@@ -1357,9 +1359,9 @@ The following table shows the probability mass function per seat for the [poll a
 | 1 | 0% | 98% |  |
 | 2 | 0% | 98% |  |
 | 3 | 1.1% | 98% |  |
-| 4 | 31% | 97% |  |
-| 5 | 42% | 66% | Median |
-| 6 | 20% | 24% |  |
+| 4 | 37% | 97% |  |
+| 5 | 39% | 60% | Median |
+| 6 | 17% | 21% |  |
 | 7 | 4% | 4% |  |
 | 8 | 0.1% | 0.1% |  |
 | 9 | 0% | 0% |  |

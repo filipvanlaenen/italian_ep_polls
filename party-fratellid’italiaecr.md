@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 27.3% | 25.2–29.3% | 24.6–30.0% | 24.1–30.6% | 23.2–32.0% |
+| N/A | [Poll Average](average.html) | 27.3% | 25.2–29.4% | 24.6–30.0% | 24.1–30.7% | 23.2–32.1% |
+| [2–7 December 2026](2026-12-07-SWG.html) | SWG <br> La7 | 28.4% | 26.8–30.1% | 26.3–30.6% | 25.9–31.0% | 25.2–31.9% |
 | [2–4 December 2026](2026-12-04-TermometroPolitico.html) | Termometro Politico | 27.7% | 26.8–28.6% | 26.6–28.9% | 26.3–29.1% | 25.9–29.6% |
 | [1 December 2026](2026-12-01-Piepoli.html) | Piepoli <br> RaiNews24 | 28.6% | 26.1–31.3% | 25.4–32.1% | 24.8–32.7% | 23.7–34.0% |
 | [25 November–1 December 2026](2026-12-01-Lab21.html) | Lab21 <br> Il Riformista | 28.1% | 26.3–30.0% | 25.8–30.5% | 25.4–31.0% | 24.6–31.9% |
@@ -289,7 +290,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [20–27 January 2026](2026-01-27-Ixè.html) | Ixè | 29.1% | N/A | N/A | N/A | N/A |
 | [26–27 January 2026](2026-01-27-EMG.html) | EMG | 28.0% | N/A | N/A | N/A | N/A |
 | [21–26 January 2026](2026-01-26-SWG.html) | SWG <br> La7 | 31.2% | N/A | N/A | N/A | N/A |
-| [20–22 January 2026](2026-01-22-TermometroPolitico.html) | Termometro Politico | 30.0% | N/A | N/A | N/A | N/A |
+| [19–22 January 2026](2026-01-22-TermometroPolitico.html) | Termometro Politico | 30.3% | N/A | N/A | N/A | N/A |
 | [21–22 January 2026](2026-01-22-Tecnè.html) | Tecnè <br> Agenzia Dire | 30.9% | N/A | N/A | N/A | N/A |
 | [19–22 January 2026](2026-01-22-Ipsos.html) | Ipsos <br> Corriere della Sera | 29.4% | N/A | N/A | N/A | N/A |
 | [20–21 January 2026](2026-01-21-Eumetra.html) | Eumetra <br> La7 | 30.5% | N/A | N/A | N/A | N/A |
@@ -698,8 +699,8 @@ The following table shows the probability mass function per percentage block of 
 | 24.5–25.5% | 10% | 95% |  |
 | 25.5–26.5% | 18% | 86% |  |
 | 26.5–27.5% | 25% | 68% | Median |
-| 27.5–28.5% | 23% | 43% |  |
-| 28.5–29.5% | 12% | 20% |  |
+| 27.5–28.5% | 22% | 44% |  |
+| 28.5–29.5% | 13% | 21% |  |
 | 29.5–30.5% | 5% | 8% |  |
 | 30.5–31.5% | 2% | 3% |  |
 | 31.5–32.5% | 0.6% | 0.9% |  |
@@ -717,6 +718,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 23 | 21–25 | 20–25 | 20–26 | 19–28 |
+| [2–7 December 2026](2026-12-07-SWG.html) | SWG <br> La7 | 24 | 24 | 24 | 23–25 | 22–26 |
 | [2–4 December 2026](2026-12-04-TermometroPolitico.html) | Termometro Politico | 23 | 23–24 | 23–24 | 22–24 | 21–24 |
 | [1 December 2026](2026-12-01-Piepoli.html) | Piepoli <br> RaiNews24 | 24 | 21–26 | 21–27 | 21–28 | 21–30 |
 | [25 November–1 December 2026](2026-12-01-Lab21.html) | Lab21 <br> Il Riformista | 24 | 23–28 | 22–28 | 21–28 | 21–28 |
@@ -995,7 +997,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [20–27 January 2026](2026-01-27-Ixè.html) | Ixè |  |  |  |  |  |
 | [26–27 January 2026](2026-01-27-EMG.html) | EMG |  |  |  |  |  |
 | [21–26 January 2026](2026-01-26-SWG.html) | SWG <br> La7 |  |  |  |  |  |
-| [20–22 January 2026](2026-01-22-TermometroPolitico.html) | Termometro Politico |  |  |  |  |  |
+| [19–22 January 2026](2026-01-22-TermometroPolitico.html) | Termometro Politico |  |  |  |  |  |
 | [21–22 January 2026](2026-01-22-Tecnè.html) | Tecnè <br> Agenzia Dire |  |  |  |  |  |
 | [19–22 January 2026](2026-01-22-Ipsos.html) | Ipsos <br> Corriere della Sera |  |  |  |  |  |
 | [20–21 January 2026](2026-01-21-Eumetra.html) | Eumetra <br> La7 |  |  |  |  |  |
@@ -1402,11 +1404,11 @@ The following table shows the probability mass function per seat for the [poll a
 | 21 | 13% | 94% |  |
 | 22 | 18% | 81% |  |
 | 23 | 23% | 63% | Median |
-| 24 | 23% | 40% |  |
-| 25 | 12% | 17% |  |
-| 26 | 3% | 5% |  |
+| 24 | 26% | 40% |  |
+| 25 | 10% | 14% |  |
+| 26 | 2% | 4% |  |
 | 27 | 0.6% | 2% |  |
-| 28 | 1.5% | 2% |  |
+| 28 | 1.4% | 2% |  |
 | 29 | 0% | 0.1% |  |
 | 30 | 0.1% | 0.1% |  |
 | 31 | 0% | 0% |  |
