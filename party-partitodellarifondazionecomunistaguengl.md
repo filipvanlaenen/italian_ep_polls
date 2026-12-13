@@ -25,7 +25,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 0.0% | N/A | N/A | N/A | N/A |
 | [30 November 2026](2026-11-30-Piepoli.html) | Piepoli | 0.0% | N/A | N/A | N/A | N/A |
 | [30 November 2026](2026-11-30-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 0.0% | N/A | N/A | N/A | N/A |
-| [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico | 0.9% | N/A | N/A | N/A | N/A |
+| [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico | 0.9% | 0.7–1.1% | 0.7–1.2% | 0.7–1.2% | 0.6–1.4% |
 | [25–26 November 2026](2026-11-26-OnlyNumbers.html) | Only Numbers | 0.0% | N/A | N/A | N/A | N/A |
 | [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera | 0.0% | N/A | N/A | N/A | N/A |
 | [25 November 2026](2026-11-25-Piepoli.html) | Piepoli | 0.0% | N/A | N/A | N/A | N/A |
@@ -706,7 +706,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 |  |  |  |  |  |
 | [30 November 2026](2026-11-30-Piepoli.html) | Piepoli |  |  |  |  |  |
 | [30 November 2026](2026-11-30-OnlyNumbers.html) | Only Numbers <br> Rai 1 |  |  |  |  |  |
-| [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico |  |  |  |  |  |
+| [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico | 0 | 0 | 0 | 0 | 0 |
 | [25–26 November 2026](2026-11-26-OnlyNumbers.html) | Only Numbers |  |  |  |  |  |
 | [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera |  |  |  |  |  |
 | [25 November 2026](2026-11-25-Piepoli.html) | Piepoli |  |  |  |  |  |

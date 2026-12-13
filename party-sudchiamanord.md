@@ -10,7 +10,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 1.3% | 0.8–1.9% | 0.6–2.2% | 0.6–2.4% | 0.4–2.9% |
+| N/A | [Poll Average](average.html) | 1.2% | 0.7–1.9% | 0.6–2.1% | 0.5–2.4% | 0.4–2.9% |
 | [12 December 2026](2026-12-12-Tecnè.html) | Tecnè <br> Tci | 1.0% | 0.7–1.6% | 0.6–1.8% | 0.5–2.0% | 0.4–2.3% |
 | [9–11 December 2026](2026-12-11-TermometroPolitico.html) | Termometro Politico | 0.0% | N/A | N/A | N/A | N/A |
 | [9 December 2026](2026-12-09-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 0.8% | 0.5–1.3% | 0.5–1.4% | 0.4–1.6% | 0.3–1.9% |
@@ -27,7 +27,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [30 November 2026](2026-11-30-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 0.8% | 0.5–1.3% | 0.5–1.4% | 0.4–1.6% | 0.3–1.9% |
 | [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico | 0.0% | N/A | N/A | N/A | N/A |
 | [25–26 November 2026](2026-11-26-OnlyNumbers.html) | Only Numbers | 0.8% | N/A | N/A | N/A | N/A |
-| [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera | 0.8% | N/A | N/A | N/A | N/A |
+| [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera | 0.8% | 0.5–1.3% | 0.5–1.4% | 0.4–1.6% | 0.3–1.9% |
 | [25 November 2026](2026-11-25-Piepoli.html) | Piepoli | 1.6% | N/A | N/A | N/A | N/A |
 | [18–25 November 2026](2026-11-25-Ipsos.html) | Ipsos <br> Corriere della Sera | 0.8% | N/A | N/A | N/A | N/A |
 | [24–25 November 2026](2026-11-25-Eumetra.html) | Eumetra <br> La7 | 1.0% | N/A | N/A | N/A | N/A |
@@ -677,10 +677,10 @@ The following table shows the probability mass function per percentage block of 
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 0.0–0.5% | 2% | 100% | Last Result |
-| 0.5–1.5% | 70% | 98% | Median |
-| 1.5–2.5% | 26% | 28% |  |
-| 2.5–3.5% | 2% | 2% |  |
+| 0.0–0.5% | 3% | 100% | Last Result |
+| 0.5–1.5% | 72% | 97% | Median |
+| 1.5–2.5% | 23% | 24% |  |
+| 2.5–3.5% | 1.4% | 1.5% |  |
 | 3.5–4.5% | 0.1% | 0.1% |  |
 | 4.5–5.5% | 0% | 0% |  |
 
@@ -710,7 +710,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [30 November 2026](2026-11-30-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 0 | 0 | 0 | 0 | 0 |
 | [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico |  |  |  |  |  |
 | [25–26 November 2026](2026-11-26-OnlyNumbers.html) | Only Numbers |  |  |  |  |  |
-| [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera |  |  |  |  |  |
+| [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera | 0 | 0 | 0 | 0 | 0 |
 | [25 November 2026](2026-11-25-Piepoli.html) | Piepoli |  |  |  |  |  |
 | [18–25 November 2026](2026-11-25-Ipsos.html) | Ipsos <br> Corriere della Sera |  |  |  |  |  |
 | [24–25 November 2026](2026-11-25-Eumetra.html) | Eumetra <br> La7 |  |  |  |  |  |

@@ -10,7 +10,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 12.8% | 11.4–14.3% | 11.0–14.7% | 10.6–15.1% | 9.9–15.9% |
+| N/A | [Poll Average](average.html) | 12.9% | 11.5–15.1% | 11.1–16.0% | 10.7–16.8% | 10.0–17.9% |
 | [12 December 2026](2026-12-12-Tecnè.html) | Tecnè <br> Tci | 12.8% | 11.4–14.4% | 11.0–14.9% | 10.6–15.3% | 10.0–16.1% |
 | [9–11 December 2026](2026-12-11-TermometroPolitico.html) | Termometro Politico | 12.5% | 11.9–13.2% | 11.7–13.4% | 11.6–13.5% | 11.2–13.9% |
 | [9 December 2026](2026-12-09-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 12.6% | 11.3–14.0% | 11.0–14.4% | 10.7–14.8% | 10.1–15.5% |
@@ -25,9 +25,9 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 13.4% | 12.4–14.6% | 12.1–14.9% | 11.8–15.2% | 11.4–15.7% |
 | [30 November 2026](2026-11-30-Piepoli.html) | Piepoli | 12.5% | 10.8–14.5% | 10.3–15.1% | 9.9–15.6% | 9.1–16.7% |
 | [30 November 2026](2026-11-30-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 13.0% | 11.7–14.5% | 11.4–14.9% | 11.1–15.2% | 10.5–16.0% |
-| [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico | 12.1% | N/A | N/A | N/A | N/A |
+| [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico | 12.1% | 11.5–12.8% | 11.3–13.0% | 11.1–13.1% | 10.8–13.5% |
 | [25–26 November 2026](2026-11-26-OnlyNumbers.html) | Only Numbers | 12.2% | N/A | N/A | N/A | N/A |
-| [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera | 15.9% | N/A | N/A | N/A | N/A |
+| [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera | 15.9% | 14.5–17.5% | 14.1–17.9% | 13.8–18.3% | 13.1–19.1% |
 | [25 November 2026](2026-11-25-Piepoli.html) | Piepoli | 12.6% | N/A | N/A | N/A | N/A |
 | [18–25 November 2026](2026-11-25-Ipsos.html) | Ipsos <br> Corriere della Sera | 15.9% | N/A | N/A | N/A | N/A |
 | [24–25 November 2026](2026-11-25-Eumetra.html) | Eumetra <br> La7 | 12.4% | N/A | N/A | N/A | N/A |
@@ -688,14 +688,16 @@ The following table shows the probability mass function per percentage block of 
 | 7.5–8.5% | 0% | 100% |  |
 | 8.5–9.5% | 0.2% | 100% |  |
 | 9.5–10.5% | 2% | 99.8% |  |
-| 10.5–11.5% | 10% | 98% |  |
-| 11.5–12.5% | 29% | 88% |  |
-| 12.5–13.5% | 35% | 59% | Median |
-| 13.5–14.5% | 18% | 25% |  |
-| 14.5–15.5% | 5% | 6% |  |
-| 15.5–16.5% | 0.9% | 1.0% |  |
-| 16.5–17.5% | 0.1% | 0.1% |  |
-| 17.5–18.5% | 0% | 0% |  |
+| 10.5–11.5% | 9% | 98% |  |
+| 11.5–12.5% | 26% | 89% |  |
+| 12.5–13.5% | 31% | 63% | Median |
+| 13.5–14.5% | 17% | 32% |  |
+| 14.5–15.5% | 7% | 15% |  |
+| 15.5–16.5% | 4% | 7% |  |
+| 16.5–17.5% | 2% | 3% |  |
+| 17.5–18.5% | 0.7% | 0.9% |  |
+| 18.5–19.5% | 0.1% | 0.2% |  |
+| 19.5–20.5% | 0% | 0% |  |
 
 
 ## Seats
@@ -706,24 +708,24 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 11 | 9–12 | 9–12 | 8–13 | 8–15 |
-| [12 December 2026](2026-12-12-Tecnè.html) | Tecnè <br> Tci | 10 | 8–12 | 8–12 | 8–13 | 8–13 |
-| [9–11 December 2026](2026-12-11-TermometroPolitico.html) | Termometro Politico | 11 | 10–11 | 10–11 | 10–11 | 10–12 |
-| [9 December 2026](2026-12-09-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 11 | 9–12 | 9–12 | 9–12 | 9–13 |
-| [7–9 December 2026](2026-12-09-BiDiMedia.html) | BiDiMedia | 12 | 12 | 12 | 12 | 10–13 |
-| [2–8 December 2026](2026-12-08-Lab21.html) | Lab21 <br> Il Riformista | 11 | 10–12 | 10–12 | 10–13 | 9–13 |
-| [2–7 December 2026](2026-12-07-SWG.html) | SWG <br> La7 | 12 | 12 | 12 | 12 | 11–13 |
+| N/A | [Poll Average](average.html) | 11 | 10–13 | 9–13 | 9–14 | 8–15 |
+| [12 December 2026](2026-12-12-Tecnè.html) | Tecnè <br> Tci | 10 | 10–12 | 9–13 | 8–13 | 8–13 |
+| [9–11 December 2026](2026-12-11-TermometroPolitico.html) | Termometro Politico | 11 | 10–11 | 10–11 | 10–11 | 10–11 |
+| [9 December 2026](2026-12-09-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 10 | 10–12 | 10–12 | 9–12 | 9–13 |
+| [7–9 December 2026](2026-12-09-BiDiMedia.html) | BiDiMedia | 12 | 11–12 | 11–12 | 11–12 | 10–13 |
+| [2–8 December 2026](2026-12-08-Lab21.html) | Lab21 <br> Il Riformista | 11 | 10–12 | 10–13 | 10–13 | 9–15 |
+| [2–7 December 2026](2026-12-07-SWG.html) | SWG <br> La7 | 12 | 12 | 12 | 11–13 | 10–13 |
 | [2–4 December 2026](2026-12-04-TermometroPolitico.html) | Termometro Politico |  |  |  |  |  |
 | [2–3 December 2026](2026-12-03-OnlyNumbers.html) | Only Numbers <br> Realpolitik |  |  |  |  |  |
 | [25 November–1 December 2026](2026-12-01-Lab21.html) | Lab21 <br> Il Riformista |  |  |  |  |  |
-| [30 November–1 December 2026](2026-12-01-EMG.html) | EMG | 12 | 11–12 | 10–12 | 9–13 | 9–13 |
-| [25–30 November 2026](2026-11-30-SWG.html) | SWG <br> La7 | 11 | 10–13 | 9–13 | 9–13 | 9–13 |
-| [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 11 | 10–12 | 10–12 | 10–12 | 9–13 |
-| [30 November 2026](2026-11-30-Piepoli.html) | Piepoli | 11 | 8–14 | 8–15 | 8–15 | 8–15 |
-| [30 November 2026](2026-11-30-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 11 | 11–12 | 10–12 | 10–12 | 9–13 |
-| [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico |  |  |  |  |  |
+| [30 November–1 December 2026](2026-12-01-EMG.html) | EMG | 11 | 10–12 | 9–12 | 9–12 | 9–13 |
+| [25–30 November 2026](2026-11-30-SWG.html) | SWG <br> La7 | 11 | 10–13 | 10–13 | 9–13 | 9–13 |
+| [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 11 | 10–12 | 10–13 | 10–13 | 9–13 |
+| [30 November 2026](2026-11-30-Piepoli.html) | Piepoli | 11 | 8–14 | 8–14 | 8–15 | 8–15 |
+| [30 November 2026](2026-11-30-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 11 | 10–12 | 10–13 | 10–13 | 9–14 |
+| [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico | 10 | 9–10 | 9–10 | 9–11 | 9–12 |
 | [25–26 November 2026](2026-11-26-OnlyNumbers.html) | Only Numbers |  |  |  |  |  |
-| [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera |  |  |  |  |  |
+| [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera | 13 | 11–14 | 11–15 | 11–16 | 11–16 |
 | [25 November 2026](2026-11-25-Piepoli.html) | Piepoli |  |  |  |  |  |
 | [18–25 November 2026](2026-11-25-Ipsos.html) | Ipsos <br> Corriere della Sera |  |  |  |  |  |
 | [24–25 November 2026](2026-11-25-Eumetra.html) | Eumetra <br> La7 |  |  |  |  |  |
@@ -1383,14 +1385,15 @@ The following table shows the probability mass function per seat for the [poll a
 | 5 | 0% | 100% |  |
 | 6 | 0% | 100% |  |
 | 7 | 0% | 100% |  |
-| 8 | 5% | 100% |  |
-| 9 | 5% | 95% |  |
-| 10 | 17% | 90% |  |
-| 11 | 23% | 72% | Median |
-| 12 | 46% | 49% |  |
-| 13 | 2% | 4% |  |
-| 14 | 1.1% | 2% |  |
-| 15 | 0.7% | 0.7% |  |
-| 16 | 0% | 0% |  |
+| 8 | 2% | 100% |  |
+| 9 | 3% | 98% |  |
+| 10 | 22% | 95% |  |
+| 11 | 29% | 72% | Median |
+| 12 | 32% | 43% |  |
+| 13 | 7% | 11% |  |
+| 14 | 3% | 4% |  |
+| 15 | 0.8% | 1.1% |  |
+| 16 | 0.3% | 0.3% |  |
+| 17 | 0% | 0% |  |
 
 

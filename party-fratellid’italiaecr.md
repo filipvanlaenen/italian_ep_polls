@@ -10,7 +10,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 27.7% | 25.7–29.6% | 25.1–30.3% | 24.6–30.9% | 23.7–32.1% |
+| N/A | [Poll Average](average.html) | 27.5% | 25.4–29.5% | 24.9–30.2% | 24.3–30.8% | 23.4–32.0% |
 | [12 December 2026](2026-12-12-Tecnè.html) | Tecnè <br> Tci | 28.3% | 26.3–30.4% | 25.8–31.0% | 25.3–31.6% | 24.4–32.6% |
 | [9–11 December 2026](2026-12-11-TermometroPolitico.html) | Termometro Politico | 27.9% | 27.0–28.8% | 26.8–29.1% | 26.6–29.3% | 26.2–29.7% |
 | [9 December 2026](2026-12-09-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 27.4% | 25.6–29.3% | 25.1–29.8% | 24.7–30.3% | 23.9–31.2% |
@@ -25,9 +25,9 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 27.4% | 26.0–28.9% | 25.6–29.3% | 25.3–29.6% | 24.6–30.3% |
 | [30 November 2026](2026-11-30-Piepoli.html) | Piepoli | 28.1% | 25.6–30.7% | 24.9–31.5% | 24.4–32.1% | 23.2–33.4% |
 | [30 November 2026](2026-11-30-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 27.6% | 25.8–29.5% | 25.3–30.0% | 24.9–30.5% | 24.1–31.4% |
-| [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico | 27.4% | N/A | N/A | N/A | N/A |
+| [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico | 27.4% | 26.5–28.3% | 26.3–28.6% | 26.0–28.8% | 25.6–29.2% |
 | [25–26 November 2026](2026-11-26-OnlyNumbers.html) | Only Numbers | 27.8% | N/A | N/A | N/A | N/A |
-| [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera | 26.0% | N/A | N/A | N/A | N/A |
+| [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera | 26.0% | 24.3–27.8% | 23.8–28.4% | 23.4–28.8% | 22.6–29.7% |
 | [25 November 2026](2026-11-25-Piepoli.html) | Piepoli | 28.6% | N/A | N/A | N/A | N/A |
 | [18–25 November 2026](2026-11-25-Ipsos.html) | Ipsos <br> Corriere della Sera | 26.0% | N/A | N/A | N/A | N/A |
 | [24–25 November 2026](2026-11-25-Eumetra.html) | Eumetra <br> La7 | 27.5% | N/A | N/A | N/A | N/A |
@@ -699,18 +699,18 @@ The following table shows the probability mass function per percentage block of 
 | 18.5–19.5% | 0% | 100% |  |
 | 19.5–20.5% | 0% | 100% |  |
 | 20.5–21.5% | 0% | 100% |  |
-| 21.5–22.5% | 0% | 100% |  |
-| 22.5–23.5% | 0.4% | 99.9% |  |
-| 23.5–24.5% | 2% | 99.6% |  |
-| 24.5–25.5% | 6% | 98% |  |
-| 25.5–26.5% | 14% | 92% |  |
-| 26.5–27.5% | 24% | 78% |  |
-| 27.5–28.5% | 27% | 54% | Median |
-| 28.5–29.5% | 16% | 27% |  |
-| 29.5–30.5% | 7% | 11% |  |
-| 30.5–31.5% | 3% | 4% |  |
-| 31.5–32.5% | 0.8% | 1.0% |  |
-| 32.5–33.5% | 0.2% | 0.3% |  |
+| 21.5–22.5% | 0.1% | 100% |  |
+| 22.5–23.5% | 0.6% | 99.9% |  |
+| 23.5–24.5% | 3% | 99.3% |  |
+| 24.5–25.5% | 8% | 97% |  |
+| 25.5–26.5% | 15% | 89% |  |
+| 26.5–27.5% | 24% | 74% |  |
+| 27.5–28.5% | 25% | 50% | Median |
+| 28.5–29.5% | 15% | 25% |  |
+| 29.5–30.5% | 7% | 10% |  |
+| 30.5–31.5% | 2% | 3% |  |
+| 31.5–32.5% | 0.7% | 0.9% |  |
+| 32.5–33.5% | 0.2% | 0.2% |  |
 | 33.5–34.5% | 0% | 0.1% |  |
 | 34.5–35.5% | 0% | 0% |  |
 
@@ -723,24 +723,24 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 23 | 21–25 | 21–26 | 20–27 | 20–27 |
-| [12 December 2026](2026-12-12-Tecnè.html) | Tecnè <br> Tci | 24 | 21–26 | 20–26 | 20–26 | 20–26 |
-| [9–11 December 2026](2026-12-11-TermometroPolitico.html) | Termometro Politico | 23 | 22–23 | 22–24 | 22–24 | 21–24 |
-| [9 December 2026](2026-12-09-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 23 | 21–27 | 20–27 | 20–27 | 19–27 |
-| [7–9 December 2026](2026-12-09-BiDiMedia.html) | BiDiMedia | 25 | 25 | 25 | 23–25 | 22–25 |
-| [2–8 December 2026](2026-12-08-Lab21.html) | Lab21 <br> Il Riformista | 23 | 21–25 | 21–25 | 21–26 | 20–28 |
-| [2–7 December 2026](2026-12-07-SWG.html) | SWG <br> La7 | 24 | 24 | 24 | 24 | 22–25 |
+| N/A | [Poll Average](average.html) | 23 | 21–25 | 20–25 | 20–26 | 19–27 |
+| [12 December 2026](2026-12-12-Tecnè.html) | Tecnè <br> Tci | 24 | 22–24 | 21–25 | 21–25 | 20–26 |
+| [9–11 December 2026](2026-12-11-TermometroPolitico.html) | Termometro Politico | 23 | 22–24 | 22–24 | 22–24 | 21–24 |
+| [9 December 2026](2026-12-09-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 22 | 21–25 | 21–25 | 21–25 | 20–27 |
+| [7–9 December 2026](2026-12-09-BiDiMedia.html) | BiDiMedia | 25 | 23–25 | 22–25 | 22–25 | 22–25 |
+| [2–8 December 2026](2026-12-08-Lab21.html) | Lab21 <br> Il Riformista | 23 | 21–25 | 21–25 | 21–25 | 20–27 |
+| [2–7 December 2026](2026-12-07-SWG.html) | SWG <br> La7 | 24 | 24 | 24 | 23–25 | 22–26 |
 | [2–4 December 2026](2026-12-04-TermometroPolitico.html) | Termometro Politico |  |  |  |  |  |
 | [2–3 December 2026](2026-12-03-OnlyNumbers.html) | Only Numbers <br> Realpolitik |  |  |  |  |  |
 | [25 November–1 December 2026](2026-12-01-Lab21.html) | Lab21 <br> Il Riformista |  |  |  |  |  |
-| [30 November–1 December 2026](2026-12-01-EMG.html) | EMG | 23 | 22–24 | 21–25 | 21–25 | 20–26 |
-| [25–30 November 2026](2026-11-30-SWG.html) | SWG <br> La7 | 24 | 24–26 | 24–26 | 23–26 | 22–27 |
-| [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 22 | 21–23 | 20–24 | 20–24 | 19–25 |
-| [30 November 2026](2026-11-30-Piepoli.html) | Piepoli | 25 | 21–27 | 21–27 | 21–28 | 20–29 |
-| [30 November 2026](2026-11-30-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 24 | 23–25 | 23–25 | 22–25 | 21–26 |
-| [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico |  |  |  |  |  |
+| [30 November–1 December 2026](2026-12-01-EMG.html) | EMG | 23 | 21–25 | 20–25 | 20–25 | 20–27 |
+| [25–30 November 2026](2026-11-30-SWG.html) | SWG <br> La7 | 24 | 24–26 | 23–26 | 21–26 | 20–27 |
+| [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 22 | 21–24 | 21–24 | 20–24 | 19–25 |
+| [30 November 2026](2026-11-30-Piepoli.html) | Piepoli | 24 | 21–27 | 21–27 | 21–27 | 20–29 |
+| [30 November 2026](2026-11-30-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 24 | 22–25 | 22–25 | 21–25 | 21–26 |
+| [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico | 23 | 22–24 | 22–24 | 22–24 | 21–24 |
 | [25–26 November 2026](2026-11-26-OnlyNumbers.html) | Only Numbers |  |  |  |  |  |
-| [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera |  |  |  |  |  |
+| [23–26 November 2026](2026-11-26-Ipsos.html) | Ipsos <br> Corriere della Sera | 21 | 20–24 | 20–25 | 19–27 | 18–27 |
 | [25 November 2026](2026-11-25-Piepoli.html) | Piepoli |  |  |  |  |  |
 | [18–25 November 2026](2026-11-25-Ipsos.html) | Ipsos <br> Corriere della Sera |  |  |  |  |  |
 | [24–25 November 2026](2026-11-25-Eumetra.html) | Eumetra <br> La7 |  |  |  |  |  |
@@ -1409,18 +1409,18 @@ The following table shows the probability mass function per seat for the [poll a
 | 14 | 0% | 100% |  |
 | 15 | 0% | 100% |  |
 | 16 | 0% | 100% |  |
-| 17 | 0% | 100% |  |
-| 18 | 0% | 100% |  |
-| 19 | 0.2% | 100% |  |
-| 20 | 3% | 99.7% |  |
-| 21 | 12% | 97% |  |
-| 22 | 10% | 85% |  |
-| 23 | 28% | 75% | Median |
-| 24 | 22% | 47% |  |
-| 25 | 18% | 24% |  |
-| 26 | 3% | 7% |  |
-| 27 | 4% | 4% |  |
-| 28 | 0.4% | 0.5% |  |
+| 17 | 0.1% | 100% |  |
+| 18 | 0.1% | 99.9% |  |
+| 19 | 0.4% | 99.8% |  |
+| 20 | 5% | 99.4% |  |
+| 21 | 9% | 94% |  |
+| 22 | 16% | 86% |  |
+| 23 | 23% | 69% | Median |
+| 24 | 26% | 46% |  |
+| 25 | 17% | 20% |  |
+| 26 | 1.2% | 3% |  |
+| 27 | 2% | 2% |  |
+| 28 | 0.3% | 0.3% |  |
 | 29 | 0% | 0.1% |  |
 | 30 | 0% | 0% |  |
 

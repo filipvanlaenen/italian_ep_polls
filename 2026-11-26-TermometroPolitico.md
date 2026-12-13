@@ -22,6 +22,7 @@
 | Sinistra Italiana (GUE/NGL) | 0.0% | 2.2% | 1.9–2.5% |1.8–2.6% |1.8–2.7% |1.6–2.8% |
 | Più Europa (RE) | 0.0% | 1.4% | 1.2–1.7% |1.1–1.7% |1.1–1.8% |1.0–1.9% |
 | Noi Moderati (EPP) | 0.0% | 1.0% | 0.8–1.2% |0.8–1.3% |0.7–1.4% |0.7–1.5% |
+| Partito della Rifondazione Comunista (GUE/NGL) | 0.0% | 0.9% | 0.7–1.1% |0.7–1.2% |0.7–1.2% |0.6–1.4% |
 | Partito Progressista (*) | 0.0% | 0.5% | 0.4–0.7% |0.4–0.8% |0.4–0.8% |0.3–0.9% |
 
 *Note:* The poll result column reflects the actual value used in the calculations. Published results may vary slightly, and in addition be rounded to fewer digits.
@@ -36,19 +37,20 @@
 
 | Party | Last Result | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:-----:|:-----------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| <a href="#fratelli-d’italia-(ecr)">Fratelli d’Italia (ECR)</a> | 0 | 22 | 22–23 |22–23 |22–23 |21–24 |
-| <a href="#partito-democratico-(s&d)">Partito Democratico (S&D)</a> | 0 | 16 | 16–17 |16–17 |16–17 |15–18 |
-| <a href="#movimento-5-stelle-(gue/ngl)">Movimento 5 Stelle (GUE/NGL)</a> | 0 | 10 | 9–10 |9–10 |9–11 |9–11 |
-| <a href="#forza-italia-(epp)">Forza Italia (EPP)</a> | 0 | 5 | 5 |4–6 |4–6 |4–6 |
-| <a href="#futuro-nazionale-(esn)">Futuro Nazionale (ESN)</a> | 0 | 5 | 5 |4–5 |4–6 |4–6 |
-| <a href="#lega-nord-(pfe)">Lega Nord (PfE)</a> | 0 | 4 | 4–5 |4–5 |4–5 |4–5 |
-| <a href="#europa-verde-(greens/efa)">Europa Verde (Greens/EFA)</a> | 0 | 3 | 3 |3–4 |2–4 |2–4 |
+| <a href="#fratelli-d’italia-(ecr)">Fratelli d’Italia (ECR)</a> | 0 | 23 | 22–24 |22–24 |22–24 |21–24 |
+| <a href="#partito-democratico-(s&d)">Partito Democratico (S&D)</a> | 0 | 16 | 15–17 |15–17 |15–17 |15–18 |
+| <a href="#movimento-5-stelle-(gue/ngl)">Movimento 5 Stelle (GUE/NGL)</a> | 0 | 10 | 9–10 |9–10 |9–11 |9–12 |
+| <a href="#forza-italia-(epp)">Forza Italia (EPP)</a> | 0 | 5 | 5–6 |5–6 |5–6 |4–6 |
+| <a href="#futuro-nazionale-(esn)">Futuro Nazionale (ESN)</a> | 0 | 5 | 4–5 |4–5 |4–6 |4–6 |
+| <a href="#lega-nord-(pfe)">Lega Nord (PfE)</a> | 0 | 5 | 4–5 |4–5 |4–5 |4–5 |
+| <a href="#europa-verde-(greens/efa)">Europa Verde (Greens/EFA)</a> | 0 | 3 | 3 |3–4 |3–4 |2–4 |
 | <a href="#azione-(re)">Azione (RE)</a> | 0 | 0 | 0 |0 |0 |0 |
 | <a href="#italia-viva-(re)">Italia Viva (RE)</a> | 0 | 0 | 0 |0 |0 |0 |
-| <a href="#sinistra-italiana-(gue/ngl)">Sinistra Italiana (GUE/NGL)</a> | 0 | 2 | 2–3 |2–3 |1–3 |1–3 |
+| <a href="#sinistra-italiana-(gue/ngl)">Sinistra Italiana (GUE/NGL)</a> | 0 | 2 | 2 |2 |2–3 |1–3 |
 | <a href="#più-europa-(re)">Più Europa (RE)</a> | 0 | 0 | 0 |0 |0 |0 |
 | <a href="#noi-moderati-(epp)">Noi Moderati (EPP)</a> | 0 | 0 | 0 |0 |0 |0 |
-| <a href="#partito-progressista-(*)">Partito Progressista (*)</a> | 0 | 0 | 0 |0 |0 |0 |
+| <a href="#partito-della-rifondazione-comunista-(gue/ngl)">Partito della Rifondazione Comunista (GUE/NGL)</a> | 0 | 0 | 0 |0 |0 |0 |
+| <a href="#partito-progressista-(*)">Partito Progressista (*)</a> | 0 | 0 | 0 |0 |0 |0–1 |
 
 ### Fratelli d’Italia (ECR)
 
@@ -80,10 +82,11 @@
 | 19 | 0% | 100% |  |
 | 20 | 0% | 100% |  |
 | 21 | 2% | 100% |  |
-| 22 | 60% | 98% | Median |
-| 23 | 36% | 38% |  |
-| 24 | 2% | 2% |  |
-| 25 | 0% | 0% |  |
+| 22 | 8% | 98% |  |
+| 23 | 59% | 90% | Median |
+| 24 | 31% | 31% |  |
+| 25 | 0.1% | 0.1% |  |
+| 26 | 0% | 0% |  |
 
 ### Partito Democratico (S&D)
 
@@ -108,9 +111,9 @@
 | 12 | 0% | 100% |  |
 | 13 | 0% | 100% |  |
 | 14 | 0% | 100% |  |
-| 15 | 2% | 100% |  |
-| 16 | 63% | 98% | Median |
-| 17 | 33% | 35% |  |
+| 15 | 27% | 100% |  |
+| 16 | 38% | 73% | Median |
+| 17 | 34% | 36% |  |
 | 18 | 2% | 2% |  |
 | 19 | 0% | 0% |  |
 
@@ -130,11 +133,12 @@
 | 5 | 0% | 100% |  |
 | 6 | 0% | 100% |  |
 | 7 | 0% | 100% |  |
-| 8 | 0% | 100% |  |
-| 9 | 20% | 100% |  |
-| 10 | 75% | 80% | Median |
-| 11 | 4% | 4% |  |
-| 12 | 0% | 0% |  |
+| 8 | 0.1% | 100% |  |
+| 9 | 30% | 99.9% |  |
+| 10 | 66% | 70% | Median |
+| 11 | 3% | 4% |  |
+| 12 | 0.7% | 0.7% |  |
+| 13 | 0% | 0% |  |
 
 ### Forza Italia (EPP)
 
@@ -148,9 +152,9 @@
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
-| 4 | 6% | 100% |  |
-| 5 | 87% | 94% | Median |
-| 6 | 7% | 7% |  |
+| 4 | 2% | 100% |  |
+| 5 | 85% | 98% | Median |
+| 6 | 13% | 13% |  |
 | 7 | 0% | 0% |  |
 
 ### Futuro Nazionale (ESN)
@@ -165,9 +169,9 @@
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
-| 4 | 7% | 100% |  |
-| 5 | 91% | 93% | Median |
-| 6 | 3% | 3% |  |
+| 4 | 39% | 100% |  |
+| 5 | 57% | 61% | Median |
+| 6 | 4% | 4% |  |
 | 7 | 0% | 0% |  |
 
 ### Lega Nord (PfE)
@@ -182,9 +186,10 @@
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
-| 4 | 77% | 100% | Median |
-| 5 | 23% | 23% |  |
-| 6 | 0% | 0% |  |
+| 4 | 26% | 100% |  |
+| 5 | 74% | 74% | Median |
+| 6 | 0.1% | 0.1% |  |
+| 7 | 0% | 0% |  |
 
 ### Europa Verde (Greens/EFA)
 
@@ -196,9 +201,9 @@
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
 | 1 | 0% | 100% |  |
-| 2 | 4% | 100% |  |
-| 3 | 91% | 96% | Median |
-| 4 | 6% | 6% |  |
+| 2 | 2% | 100% |  |
+| 3 | 93% | 98% | Median |
+| 4 | 5% | 5% |  |
 | 5 | 0% | 0% |  |
 
 ### Azione (RE)
@@ -230,9 +235,9 @@
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 0% | 100% | Last Result |
-| 1 | 5% | 100% |  |
-| 2 | 62% | 95% | Median |
-| 3 | 33% | 33% |  |
+| 1 | 2% | 100% |  |
+| 2 | 95% | 98% | Median |
+| 3 | 3% | 3% |  |
 | 4 | 0% | 0% |  |
 
 ### Più Europa (RE)
@@ -255,6 +260,16 @@
 |:---------------:|:-----------:|:-----------:|:-------------:|
 | 0 | 100% | 100% | Last Result, Median |
 
+### Partito della Rifondazione Comunista (GUE/NGL)
+
+*For a full overview of the results for this party, see the [Partito della Rifondazione Comunista (GUE/NGL)](party-partitodellarifondazionecomunistaguengl.html) page.*
+
+![Graph with seats probability mass function not yet produced](2026-11-26-TermometroPolitico-seats-pmf-partitodellarifondazionecomunistaguengl.png "Seats Probability Mass Function")
+
+| Number of Seats | Probability | Accumulated | Special Marks |
+|:---------------:|:-----------:|:-----------:|:-------------:|
+| 0 | 100% | 100% | Last Result, Median |
+
 ### Partito Progressista (*)
 
 *For a full overview of the results for this party, see the [Partito Progressista (*)](party-partitoprogressista.html) page.*
@@ -263,8 +278,8 @@
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 99.6% | 100% | Last Result, Median |
-| 1 | 0.4% | 0.4% |  |
+| 0 | 99.5% | 100% | Last Result, Median |
+| 1 | 0.5% | 0.5% |  |
 | 2 | 0% | 0% |  |
 
 
@@ -276,8 +291,8 @@
 
 | Coalition | Last Result | Median | Majority? | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:---------:|:-----------:|:------:|:---------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| Futuro Nazionale (ESN) | 0 | 5 | 0% | 5 | 4–5 | 4–6 | 4–6 |
-| Lega Nord (PfE) | 0 | 4 | 0% | 4–5 | 4–5 | 4–5 | 4–5 |
+| Futuro Nazionale (ESN) | 0 | 5 | 0% | 4–5 | 4–5 | 4–6 | 4–6 |
+| Lega Nord (PfE) | 0 | 5 | 0% | 4–5 | 4–5 | 4–5 | 4–5 |
 
 ### Futuro Nazionale (ESN)
 
@@ -289,9 +304,9 @@
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
-| 4 | 7% | 100% |  |
-| 5 | 91% | 93% | Median |
-| 6 | 3% | 3% |  |
+| 4 | 39% | 100% |  |
+| 5 | 57% | 61% | Median |
+| 6 | 4% | 4% |  |
 | 7 | 0% | 0% |  |
 
 ### Lega Nord (PfE)
@@ -304,9 +319,10 @@
 | 1 | 0% | 100% |  |
 | 2 | 0% | 100% |  |
 | 3 | 0% | 100% |  |
-| 4 | 77% | 100% | Median |
-| 5 | 23% | 23% |  |
-| 6 | 0% | 0% |  |
+| 4 | 26% | 100% |  |
+| 5 | 74% | 74% | Median |
+| 6 | 0.1% | 0.1% |  |
+| 7 | 0% | 0% |  |
 
 
 ## Technical Information
@@ -320,6 +336,6 @@
 ### Calculations
 
 + **Sample size:** 4100
-+ **Simulations done:** 2,097,152
-+ **Error estimate:** 0.76%
++ **Simulations done:** 1,048,576
++ **Error estimate:** 1.27%
 
