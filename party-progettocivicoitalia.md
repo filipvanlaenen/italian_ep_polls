@@ -31,7 +31,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [25 November 2026](2026-11-25-Piepoli.html) | Piepoli | 0.0% | N/A | N/A | N/A | N/A |
 | [18–25 November 2026](2026-11-25-Ipsos.html) | Ipsos <br> Corriere della Sera | 0.0% | N/A | N/A | N/A | N/A |
 | [24–25 November 2026](2026-11-25-Eumetra.html) | Eumetra <br> La7 | 0.0% | N/A | N/A | N/A | N/A |
-| [18–24 November 2026](2026-11-24-Lab21.html) | Lab21 <br> Il Riformista | 1.4% | N/A | N/A | N/A | N/A |
+| [18–24 November 2026](2026-11-24-Lab21.html) | Lab21 <br> Il Riformista | 1.4% | 1.0–2.0% | 0.9–2.2% | 0.8–2.3% | 0.7–2.7% |
 | [18–23 November 2026](2026-11-23-SWG.html) | SWG <br> La7 | 0.0% | N/A | N/A | N/A | N/A |
 | [20–23 November 2026](2026-11-23-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 0.0% | N/A | N/A | N/A | N/A |
 | [18–19 November 2026](2026-11-19-TermometroPolitico.html) | Termometro Politico | 0.0% | N/A | N/A | N/A | N/A |
@@ -714,7 +714,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [25 November 2026](2026-11-25-Piepoli.html) | Piepoli |  |  |  |  |  |
 | [18–25 November 2026](2026-11-25-Ipsos.html) | Ipsos <br> Corriere della Sera |  |  |  |  |  |
 | [24–25 November 2026](2026-11-25-Eumetra.html) | Eumetra <br> La7 |  |  |  |  |  |
-| [18–24 November 2026](2026-11-24-Lab21.html) | Lab21 <br> Il Riformista |  |  |  |  |  |
+| [18–24 November 2026](2026-11-24-Lab21.html) | Lab21 <br> Il Riformista | 0 | 0 | 0 | 0 | 0 |
 | [18–23 November 2026](2026-11-23-SWG.html) | SWG <br> La7 |  |  |  |  |  |
 | [20–23 November 2026](2026-11-23-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 |  |  |  |  |  |
 | [18–19 November 2026](2026-11-19-TermometroPolitico.html) | Termometro Politico |  |  |  |  |  |
