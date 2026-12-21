@@ -11,6 +11,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 1.3% | 0.7–2.0% | 0.6–2.3% | 0.5–2.6% | 0.3–3.1% |
+| [9–14 December 2026](2026-12-14-SWG.html) | SWG <br> La7 | 0.0% | N/A | N/A | N/A | N/A |
+| [9–14 December 2026](2026-12-14-Ixè.html) | Ixè | 0.0% | N/A | N/A | N/A | N/A |
 | [12 December 2026](2026-12-12-Tecnè.html) | Tecnè <br> Tci | 0.0% | N/A | N/A | N/A | N/A |
 | [9–11 December 2026](2026-12-11-TermometroPolitico.html) | Termometro Politico | 0.0% | N/A | N/A | N/A | N/A |
 | [9 December 2026](2026-12-09-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 0.0% | N/A | N/A | N/A | N/A |
@@ -23,7 +25,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [30 November–1 December 2026](2026-12-01-EMG.html) | EMG | 1.4% | 1.0–2.0% | 0.9–2.2% | 0.8–2.3% | 0.7–2.7% |
 | [25–30 November 2026](2026-11-30-SWG.html) | SWG <br> La7 | 0.0% | N/A | N/A | N/A | N/A |
 | [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 0.0% | N/A | N/A | N/A | N/A |
-| [30 November 2026](2026-11-30-Piepoli.html) | Piepoli | 1.6% | 1.1–2.5% | 0.9–2.8% | 0.8–3.0% | 0.6–3.6% |
+| [30 November 2026](2026-11-30-Piepoli.html) | Piepoli <br> RaiNews24 | 1.6% | 1.1–2.5% | 0.9–2.8% | 0.8–3.0% | 0.6–3.6% |
 | [30 November 2026](2026-11-30-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 0.0% | N/A | N/A | N/A | N/A |
 | [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico | 0.0% | N/A | N/A | N/A | N/A |
 | [25–26 November 2026](2026-11-26-OnlyNumbers.html) | Only Numbers | 0.0% | N/A | N/A | N/A | N/A |
@@ -694,6 +696,8 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 0 | 0 | 0 | 0 | 0 |
+| [9–14 December 2026](2026-12-14-SWG.html) | SWG <br> La7 |  |  |  |  |  |
+| [9–14 December 2026](2026-12-14-Ixè.html) | Ixè |  |  |  |  |  |
 | [12 December 2026](2026-12-12-Tecnè.html) | Tecnè <br> Tci |  |  |  |  |  |
 | [9–11 December 2026](2026-12-11-TermometroPolitico.html) | Termometro Politico |  |  |  |  |  |
 | [9 December 2026](2026-12-09-OnlyNumbers.html) | Only Numbers <br> Rai 1 |  |  |  |  |  |
@@ -706,7 +710,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [30 November–1 December 2026](2026-12-01-EMG.html) | EMG | 0 | 0 | 0 | 0 | 0 |
 | [25–30 November 2026](2026-11-30-SWG.html) | SWG <br> La7 |  |  |  |  |  |
 | [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 |  |  |  |  |  |
-| [30 November 2026](2026-11-30-Piepoli.html) | Piepoli | 0 | 0 | 0 | 0 | 0 |
+| [30 November 2026](2026-11-30-Piepoli.html) | Piepoli <br> RaiNews24 | 0 | 0 | 0 | 0 | 0 |
 | [30 November 2026](2026-11-30-OnlyNumbers.html) | Only Numbers <br> Rai 1 |  |  |  |  |  |
 | [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico |  |  |  |  |  |
 | [25–26 November 2026](2026-11-26-OnlyNumbers.html) | Only Numbers |  |  |  |  |  |
