@@ -11,13 +11,26 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 0.6% | 0.3–0.9% | 0.3–1.0% | 0.2–1.2% | 0.2–1.4% |
+| [16–21 December 2026](2026-12-21-SWG.html) | SWG <br> La7 | 0.0% | N/A | N/A | N/A | N/A |
+| [19–21 December 2026](2026-12-21-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 0.0% | N/A | N/A | N/A | N/A |
+| [17–18 December 2026](2026-12-18-Demopolis.html) | Demopolis | 0.0% | N/A | N/A | N/A | N/A |
+| [15–17 December 2026](2026-12-17-TermometroPolitico.html) | Termometro Politico | 0.0% | N/A | N/A | N/A | N/A |
+| [14–17 December 2026](2026-12-17-Ipsos.html) | Ipsos <br> Corriere della Sera | 0.0% | N/A | N/A | N/A | N/A |
+| [15–16 December 2026](2026-12-16-Izi.html) | Izi | 0.0% | N/A | N/A | N/A | N/A |
+| [14–15 December 2026](2026-12-15-Piepoli.html) | Piepoli | 0.0% | N/A | N/A | N/A | N/A |
+| [9–15 December 2026](2026-12-15-Lab21.html) | Lab21 <br> Il Riformista | 0.0% | N/A | N/A | N/A | N/A |
+| [14–15 December 2026](2026-12-15-EMG.html) | EMG <br> Rai 3 | 0.0% | N/A | N/A | N/A | N/A |
 | [9–14 December 2026](2026-12-14-SWG.html) | SWG <br> La7 | 0.0% | N/A | N/A | N/A | N/A |
+| [11–14 December 2026](2026-12-14-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 0.0% | N/A | N/A | N/A | N/A |
 | [9–14 December 2026](2026-12-14-Ixè.html) | Ixè | 0.0% | N/A | N/A | N/A | N/A |
 | [12 December 2026](2026-12-12-Tecnè.html) | Tecnè <br> Tci | 0.0% | N/A | N/A | N/A | N/A |
 | [9–11 December 2026](2026-12-11-TermometroPolitico.html) | Termometro Politico | 0.0% | N/A | N/A | N/A | N/A |
+| [7–11 December 2026](2026-12-11-SigmaConsulting.html) | Sigma Consulting <br> Piave | 0.0% | N/A | N/A | N/A | N/A |
+| [11 December 2026](2026-12-11-Piepoli.html) | Piepoli | 0.0% | N/A | N/A | N/A | N/A |
 | [9 December 2026](2026-12-09-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 0.0% | N/A | N/A | N/A | N/A |
 | [7–9 December 2026](2026-12-09-BiDiMedia.html) | BiDiMedia | 0.5% | 0.3–0.9% | 0.3–1.1% | 0.2–1.2% | 0.2–1.4% |
 | [2–8 December 2026](2026-12-08-Lab21.html) | Lab21 <br> Il Riformista | 0.0% | N/A | N/A | N/A | N/A |
+| [26 November–7 December 2026](2026-12-07-Tecnè.html) | Tecnè <br> Tci | 0.0% | N/A | N/A | N/A | N/A |
 | [2–7 December 2026](2026-12-07-SWG.html) | SWG <br> La7 | 0.0% | N/A | N/A | N/A | N/A |
 | [2–4 December 2026](2026-12-04-TermometroPolitico.html) | Termometro Politico | 0.0% | N/A | N/A | N/A | N/A |
 | [2–3 December 2026](2026-12-03-OnlyNumbers.html) | Only Numbers <br> Realpolitik | 0.0% | N/A | N/A | N/A | N/A |
@@ -25,7 +38,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [30 November–1 December 2026](2026-12-01-EMG.html) | EMG | 0.0% | N/A | N/A | N/A | N/A |
 | [25–30 November 2026](2026-11-30-SWG.html) | SWG <br> La7 | 0.0% | N/A | N/A | N/A | N/A |
 | [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 0.0% | N/A | N/A | N/A | N/A |
-| [30 November 2026](2026-11-30-Piepoli.html) | Piepoli <br> RaiNews24 | 0.0% | N/A | N/A | N/A | N/A |
+| [30 November 2026](2026-11-30-Piepoli.html) | Piepoli | 0.0% | N/A | N/A | N/A | N/A |
 | [30 November 2026](2026-11-30-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 0.0% | N/A | N/A | N/A | N/A |
 | [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico | 0.0% | N/A | N/A | N/A | N/A |
 | [25–26 November 2026](2026-11-26-OnlyNumbers.html) | Only Numbers | 0.0% | N/A | N/A | N/A | N/A |
@@ -109,6 +122,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [15–16 September 2026](2026-09-16-Eumetra.html) | Eumetra <br> La7 | 0.0% | N/A | N/A | N/A | N/A |
 | [15 September 2026](2026-09-15-Tecnè.html) | Tecnè | 0.0% | N/A | N/A | N/A | N/A |
 | [9–14 September 2026](2026-09-14-SWG.html) | SWG <br> La7 | 0.0% | N/A | N/A | N/A | N/A |
+| [14 September 2026](2026-09-14-Piepoli.html) | Piepoli | 0.0% | N/A | N/A | N/A | N/A |
 | [14 September 2026](2026-09-14-OnlyNumbers.html) | Only Numbers | 0.0% | N/A | N/A | N/A | N/A |
 | [2–10 September 2026](2026-09-10-Winpoll.html) | Winpoll | 1.5% | 1.2–2.0% | 1.1–2.2% | 1.0–2.3% | 0.9–2.6% |
 | [8–10 September 2026](2026-09-10-TermometroPolitico.html) | Termometro Politico | 0.0% | N/A | N/A | N/A | N/A |
@@ -694,13 +708,26 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 0 | 0 | 0 | 0 | 0 |
+| [16–21 December 2026](2026-12-21-SWG.html) | SWG <br> La7 |  |  |  |  |  |
+| [19–21 December 2026](2026-12-21-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 |  |  |  |  |  |
+| [17–18 December 2026](2026-12-18-Demopolis.html) | Demopolis |  |  |  |  |  |
+| [15–17 December 2026](2026-12-17-TermometroPolitico.html) | Termometro Politico |  |  |  |  |  |
+| [14–17 December 2026](2026-12-17-Ipsos.html) | Ipsos <br> Corriere della Sera |  |  |  |  |  |
+| [15–16 December 2026](2026-12-16-Izi.html) | Izi |  |  |  |  |  |
+| [14–15 December 2026](2026-12-15-Piepoli.html) | Piepoli |  |  |  |  |  |
+| [9–15 December 2026](2026-12-15-Lab21.html) | Lab21 <br> Il Riformista |  |  |  |  |  |
+| [14–15 December 2026](2026-12-15-EMG.html) | EMG <br> Rai 3 |  |  |  |  |  |
 | [9–14 December 2026](2026-12-14-SWG.html) | SWG <br> La7 |  |  |  |  |  |
+| [11–14 December 2026](2026-12-14-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 |  |  |  |  |  |
 | [9–14 December 2026](2026-12-14-Ixè.html) | Ixè |  |  |  |  |  |
 | [12 December 2026](2026-12-12-Tecnè.html) | Tecnè <br> Tci |  |  |  |  |  |
 | [9–11 December 2026](2026-12-11-TermometroPolitico.html) | Termometro Politico |  |  |  |  |  |
+| [7–11 December 2026](2026-12-11-SigmaConsulting.html) | Sigma Consulting <br> Piave |  |  |  |  |  |
+| [11 December 2026](2026-12-11-Piepoli.html) | Piepoli |  |  |  |  |  |
 | [9 December 2026](2026-12-09-OnlyNumbers.html) | Only Numbers <br> Rai 1 |  |  |  |  |  |
 | [7–9 December 2026](2026-12-09-BiDiMedia.html) | BiDiMedia | 0 | 0 | 0 | 0 | 0 |
 | [2–8 December 2026](2026-12-08-Lab21.html) | Lab21 <br> Il Riformista |  |  |  |  |  |
+| [26 November–7 December 2026](2026-12-07-Tecnè.html) | Tecnè <br> Tci |  |  |  |  |  |
 | [2–7 December 2026](2026-12-07-SWG.html) | SWG <br> La7 |  |  |  |  |  |
 | [2–4 December 2026](2026-12-04-TermometroPolitico.html) | Termometro Politico |  |  |  |  |  |
 | [2–3 December 2026](2026-12-03-OnlyNumbers.html) | Only Numbers <br> Realpolitik |  |  |  |  |  |
@@ -708,7 +735,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [30 November–1 December 2026](2026-12-01-EMG.html) | EMG |  |  |  |  |  |
 | [25–30 November 2026](2026-11-30-SWG.html) | SWG <br> La7 |  |  |  |  |  |
 | [27–30 November 2026](2026-11-30-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 |  |  |  |  |  |
-| [30 November 2026](2026-11-30-Piepoli.html) | Piepoli <br> RaiNews24 |  |  |  |  |  |
+| [30 November 2026](2026-11-30-Piepoli.html) | Piepoli |  |  |  |  |  |
 | [30 November 2026](2026-11-30-OnlyNumbers.html) | Only Numbers <br> Rai 1 |  |  |  |  |  |
 | [24–26 November 2026](2026-11-26-TermometroPolitico.html) | Termometro Politico |  |  |  |  |  |
 | [25–26 November 2026](2026-11-26-OnlyNumbers.html) | Only Numbers |  |  |  |  |  |
@@ -792,6 +819,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [15–16 September 2026](2026-09-16-Eumetra.html) | Eumetra <br> La7 |  |  |  |  |  |
 | [15 September 2026](2026-09-15-Tecnè.html) | Tecnè |  |  |  |  |  |
 | [9–14 September 2026](2026-09-14-SWG.html) | SWG <br> La7 |  |  |  |  |  |
+| [14 September 2026](2026-09-14-Piepoli.html) | Piepoli |  |  |  |  |  |
 | [14 September 2026](2026-09-14-OnlyNumbers.html) | Only Numbers |  |  |  |  |  |
 | [2–10 September 2026](2026-09-10-Winpoll.html) | Winpoll | 0 | 0 | 0 | 0 | 0 |
 | [8–10 September 2026](2026-09-10-TermometroPolitico.html) | Termometro Politico |  |  |  |  |  |
