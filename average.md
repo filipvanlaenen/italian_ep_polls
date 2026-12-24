@@ -10,9 +10,9 @@ The table below lists the polls on which the average is based. They are the most
 |:----------:|:----------------------------:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | 9 June 2024 | General Election | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 |
 | N/A | Poll Average | 11–16% <br> 9–13 | N/A <br> N/A | 0–2% <br> 0 | 0–1% <br> 0 | 1–3% <br> 1–3 | 2–5% <br> 2–4 | N/A <br> N/A | 17–23% <br> 13–20 | N/A <br> N/A | 1–3% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | N/A <br> N/A | 2–5% <br> 0–4 | N/A <br> N/A | 1–4% <br> 0 | N/A <br> N/A | N/A <br> N/A | 0–2% <br> 0 | N/A <br> N/A | 1–2% <br> 0 | 5–9% <br> 4–7 | N/A <br> N/A | 25–31% <br> 20–26 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 4–8% <br> 3–6 | 5–9% <br> 4–7 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0–2% <br> 0 | 0–1% <br> 0–1 | 1–3% <br> 0 | 0–2% <br> 0 |
-| [16–21 December 2026](2026-12-21-SWG.html) | SWG <br> La7 | 12–15% <br> 11–12 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–3% <br> 1–2 | 2–5% <br> 3–4 | N/A <br> N/A | 18–22% <br> 15–17 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | N/A <br> N/A | 3–5% <br> 0–3 | N/A <br> N/A | 1–3% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | 6–9% <br> 4–5 | N/A <br> N/A | 26–31% <br> 23–24 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 5–7% <br> 5–6 | 5–7% <br> 5–6 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0–1% <br> 0 | N/A <br> N/A | 1–2% <br> 0 |
-| [19–21 December 2026](2026-12-21-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 12–16% <br> 10–13 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 2–3% <br> 2–3 | 3–5% <br> 3–4 | N/A <br> N/A | 18–22% <br> 15–17 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 2–4% <br> 0–3 | N/A <br> N/A | 2–4% <br> 0 | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | N/A <br> N/A | N/A <br> N/A | 6–8% <br> 4–6 | N/A <br> N/A | 25–30% <br> 21–24 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 4–6% <br> 4–5 | 5–7% <br> 4–6 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | 0–1% <br> 0–1 | N/A <br> N/A | N/A <br> N/A |
-| [17–18 December 2026](2026-12-18-Demopolis.html) | Demopolis | 12–15% <br> 10–12 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 2–3% <br> 1–3 | 3–4% <br> 2–4 | N/A <br> N/A | 19–22% <br> 15–18 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 2–4% <br> 0 | N/A <br> N/A | 2–3% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 6–8% <br> 3–6 | N/A <br> N/A | 26–30% <br> 21–24 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 5–7% <br> 4–6 | 5–7% <br> 4–6 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0–1% <br> 0–1 | N/A <br> N/A | N/A <br> N/A |
+| [16–21 December 2026](2026-12-21-SWG.html) | SWG <br> La7 | 12–15% <br> 11–13 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–3% <br> 1–2 | 2–5% <br> 3–4 | N/A <br> N/A | 18–22% <br> 15–17 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | N/A <br> N/A | 3–5% <br> 0–4 | N/A <br> N/A | 1–3% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | 6–9% <br> 4–5 | N/A <br> N/A | 26–31% <br> 22–25 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 5–7% <br> 5–6 | 5–7% <br> 4–6 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0–1% <br> 0 | N/A <br> N/A | 1–2% <br> 0 |
+| [19–21 December 2026](2026-12-21-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 12–16% <br> 10–13 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 2–3% <br> 2–3 | 3–5% <br> 3–4 | N/A <br> N/A | 18–22% <br> 15–17 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 2–4% <br> 0–3 | N/A <br> N/A | 2–4% <br> 0 | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | N/A <br> N/A | N/A <br> N/A | 6–8% <br> 4–6 | N/A <br> N/A | 25–30% <br> 21–24 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 4–6% <br> 4–6 | 5–7% <br> 4–6 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | 0–1% <br> 0–1 | N/A <br> N/A | N/A <br> N/A |
+| [17–18 December 2026](2026-12-18-Demopolis.html) | Demopolis | 12–15% <br> 10–12 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 2–3% <br> 1–3 | 3–4% <br> 2–4 | N/A <br> N/A | 19–22% <br> 15–18 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 2–4% <br> 0 | N/A <br> N/A | 2–3% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 6–8% <br> 4–5 | N/A <br> N/A | 26–30% <br> 21–24 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 5–7% <br> 4–6 | 5–7% <br> 4–6 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0–1% <br> 0–1 | N/A <br> N/A | N/A <br> N/A |
 | [15–17 December 2026](2026-12-17-TermometroPolitico.html) | Termometro Politico | 12–14% <br> 10–11 | N/A <br> N/A | 1% <br> 0 | N/A <br> N/A | 2–3% <br> 2 | 3–4% <br> 2–3 | N/A <br> N/A | 19–21% <br> 16–18 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | N/A <br> N/A | 3–4% <br> 0 | N/A <br> N/A | 2–3% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1% <br> 0 | 6–8% <br> 4–5 | N/A <br> N/A | 27–30% <br> 22–24 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 5–6% <br> 4–5 | 5–7% <br> 4–5 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0–1% <br> 0 | N/A <br> N/A | N/A <br> N/A |
 | [14–17 December 2026](2026-12-17-Ipsos.html) | Ipsos <br> Corriere della Sera | 13–18% <br> 11–15 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–3% <br> 1–3 | 2–5% <br> 2–4 | N/A <br> N/A | 16–21% <br> 13–17 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–3% <br> 0 | N/A <br> N/A | 3–5% <br> 0–4 | N/A <br> N/A | 1–3% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0–2% <br> 0 | 5–8% <br> 3–6 | N/A <br> N/A | 24–30% <br> 20–25 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 4–7% <br> 0–6 | 6–10% <br> 4–8 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0–1% <br> 0–1 | N/A <br> N/A | 0–2% <br> 0 |
 | [15–16 December 2026](2026-12-16-Izi.html) | Izi | 13–17% <br> 10–15 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–3% <br> 1–3 | 2–4% <br> 2–4 | N/A <br> N/A | 17–22% <br> 13–20 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | N/A <br> N/A | 3–5% <br> 0–4 | N/A <br> N/A | 2–4% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | 5–8% <br> 4–6 | N/A <br> N/A | 25–31% <br> 21–27 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 4–7% <br> 4–6 | 5–8% <br> 4–7 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0–1% <br> 0–1 | 0–2% <br> 0 | 1–2% <br> 0 |
@@ -549,11 +549,11 @@ Only polls for which at least the sample size has been published are included in
 | 7 | 0% | 100% |  |
 | 8 | 1.4% | 100% |  |
 | 9 | 5% | 98.5% |  |
-| 10 | 18% | 94% |  |
-| 11 | 37% | 76% | Median |
-| 12 | 26% | 39% |  |
-| 13 | 11% | 13% |  |
-| 14 | 1.5% | 2% |  |
+| 10 | 16% | 94% |  |
+| 11 | 37% | 77% | Median |
+| 12 | 28% | 40% |  |
+| 13 | 10% | 12% |  |
+| 14 | 1.4% | 2% |  |
 | 15 | 0.6% | 0.7% |  |
 | 16 | 0.1% | 0.1% |  |
 | 17 | 0% | 0% |  |
@@ -596,7 +596,7 @@ Only polls for which at least the sample size has been published are included in
 | 1 | 21% | 99.9% |  |
 | 2 | 63% | 79% | Median |
 | 3 | 16% | 16% |  |
-| 4 | 0.6% | 0.6% |  |
+| 4 | 0.5% | 0.5% |  |
 | 5 | 0% | 0% |  |
 
 ### Europa Verde (Greens/EFA)
@@ -610,8 +610,8 @@ Only polls for which at least the sample size has been published are included in
 | 0 | 0.1% | 100% | Last Result |
 | 1 | 0.1% | 99.9% |  |
 | 2 | 13% | 99.9% |  |
-| 3 | 48% | 87% | Median |
-| 4 | 37% | 39% |  |
+| 3 | 49% | 87% | Median |
+| 4 | 36% | 38% |  |
 | 5 | 2% | 2% |  |
 | 6 | 0.2% | 0.2% |  |
 | 7 | 0% | 0% |  |
@@ -646,9 +646,9 @@ Only polls for which at least the sample size has been published are included in
 | 13 | 3% | 100% |  |
 | 14 | 3% | 97% |  |
 | 15 | 15% | 94% |  |
-| 16 | 27% | 79% |  |
-| 17 | 29% | 52% | Median |
-| 18 | 17% | 23% |  |
+| 16 | 28% | 79% |  |
+| 17 | 28% | 51% | Median |
+| 18 | 16% | 22% |  |
 | 19 | 4% | 6% |  |
 | 20 | 2% | 3% |  |
 | 21 | 0.3% | 0.4% |  |
@@ -794,7 +794,7 @@ Only polls for which at least the sample size has been published are included in
 | 1 | 0% | 99.8% |  |
 | 2 | 0% | 99.8% |  |
 | 3 | 2% | 99.8% |  |
-| 4 | 19% | 98% |  |
+| 4 | 20% | 98% |  |
 | 5 | 55% | 78% | Median |
 | 6 | 20% | 23% |  |
 | 7 | 3% | 3% |  |
@@ -836,10 +836,10 @@ Only polls for which at least the sample size has been published are included in
 | 18 | 0.1% | 100% |  |
 | 19 | 1.0% | 99.9% |  |
 | 20 | 3% | 98.9% |  |
-| 21 | 12% | 96% |  |
-| 22 | 25% | 84% |  |
-| 23 | 22% | 58% | Median |
-| 24 | 12% | 37% |  |
+| 21 | 11% | 96% |  |
+| 22 | 26% | 85% |  |
+| 23 | 24% | 59% | Median |
+| 24 | 11% | 35% |  |
 | 25 | 19% | 24% |  |
 | 26 | 4% | 5% |  |
 | 27 | 1.4% | 2% |  |
@@ -895,8 +895,8 @@ Only polls for which at least the sample size has been published are included in
 | 1 | 0% | 98.8% |  |
 | 2 | 0% | 98.8% |  |
 | 3 | 0.1% | 98.8% |  |
-| 4 | 17% | 98.7% |  |
-| 5 | 45% | 82% | Median |
+| 4 | 15% | 98.7% |  |
+| 5 | 47% | 84% | Median |
 | 6 | 26% | 37% |  |
 | 7 | 10% | 11% |  |
 | 8 | 1.3% | 1.4% |  |
@@ -975,8 +975,8 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 79% | 100% | Last Result, Median |
-| 1 | 21% | 21% |  |
+| 0 | 80% | 100% | Last Result, Median |
+| 1 | 20% | 20% |  |
 | 2 | 0.1% | 0.1% |  |
 | 3 | 0% | 0% |  |
 
@@ -1051,10 +1051,10 @@ Only polls for which at least the sample size has been published are included in
 | 18 | 0.1% | 100% |  |
 | 19 | 1.0% | 99.9% |  |
 | 20 | 3% | 98.9% |  |
-| 21 | 12% | 96% |  |
-| 22 | 25% | 84% |  |
-| 23 | 22% | 58% | Median |
-| 24 | 12% | 37% |  |
+| 21 | 11% | 96% |  |
+| 22 | 26% | 85% |  |
+| 23 | 24% | 59% | Median |
+| 24 | 11% | 35% |  |
 | 25 | 19% | 24% |  |
 | 26 | 4% | 5% |  |
 | 27 | 1.4% | 2% |  |
@@ -1083,9 +1083,9 @@ Only polls for which at least the sample size has been published are included in
 | 13 | 3% | 100% |  |
 | 14 | 3% | 97% |  |
 | 15 | 15% | 94% |  |
-| 16 | 27% | 79% |  |
-| 17 | 29% | 52% | Median |
-| 18 | 17% | 23% |  |
+| 16 | 28% | 79% |  |
+| 17 | 28% | 51% | Median |
+| 18 | 16% | 22% |  |
 | 19 | 4% | 6% |  |
 | 20 | 2% | 3% |  |
 | 21 | 0.3% | 0.4% |  |
@@ -1112,10 +1112,10 @@ Only polls for which at least the sample size has been published are included in
 | 9 | 0.2% | 100% |  |
 | 10 | 2% | 99.8% |  |
 | 11 | 5% | 98% |  |
-| 12 | 21% | 93% |  |
-| 13 | 32% | 72% | Median |
-| 14 | 26% | 39% |  |
-| 15 | 10% | 13% |  |
+| 12 | 20% | 93% |  |
+| 13 | 33% | 73% | Median |
+| 14 | 28% | 40% |  |
+| 15 | 9% | 12% |  |
 | 16 | 3% | 4% |  |
 | 17 | 0.4% | 0.5% |  |
 | 18 | 0.1% | 0.1% |  |
@@ -1132,7 +1132,7 @@ Only polls for which at least the sample size has been published are included in
 | 2 | 0% | 99.8% |  |
 | 3 | 0% | 99.8% |  |
 | 4 | 2% | 99.8% |  |
-| 5 | 19% | 98% | Median |
+| 5 | 20% | 98% | Median |
 | 6 | 55% | 78% |  |
 | 7 | 20% | 23% |  |
 | 8 | 3% | 3% |  |
@@ -1149,8 +1149,8 @@ Only polls for which at least the sample size has been published are included in
 | 1 | 0% | 98.8% |  |
 | 2 | 0% | 98.8% |  |
 | 3 | 0.1% | 98.8% |  |
-| 4 | 17% | 98.7% |  |
-| 5 | 45% | 82% | Median |
+| 4 | 15% | 98.7% |  |
+| 5 | 47% | 84% | Median |
 | 6 | 26% | 37% |  |
 | 7 | 10% | 11% |  |
 | 8 | 1.3% | 1.4% |  |
@@ -1183,8 +1183,8 @@ Only polls for which at least the sample size has been published are included in
 | 0 | 0.1% | 100% | Last Result |
 | 1 | 0.1% | 99.9% |  |
 | 2 | 13% | 99.9% |  |
-| 3 | 48% | 87% | Median |
-| 4 | 37% | 39% |  |
+| 3 | 49% | 87% | Median |
+| 4 | 36% | 38% |  |
 | 5 | 2% | 2% |  |
 | 6 | 0.2% | 0.2% |  |
 | 7 | 0% | 0% |  |
@@ -1210,8 +1210,8 @@ Only polls for which at least the sample size has been published are included in
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 79% | 100% | Last Result, Median |
-| 1 | 21% | 21% |  |
+| 0 | 80% | 100% | Last Result, Median |
+| 1 | 20% | 20% |  |
 | 2 | 0.1% | 0.1% |  |
 | 3 | 0% | 0.1% |  |
 | 4 | 0% | 0% |  |
@@ -1229,5 +1229,5 @@ Only polls for which at least the sample size has been published are included in
 
 + **Number of polls included in this average:** 15
 + **Lowest number of simulations done in a poll included in this average:** 1,048,576
-+ **Total number of simulations done in the polls included in this average:** 19,922,944
++ **Total number of simulations done in the polls included in this average:** 23,068,672
 + **Error estimate:** 6.36%
