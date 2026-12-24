@@ -720,9 +720,9 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [9–14 December 2026](2026-12-14-SWG.html) | SWG <br> La7 | 0 | 0 | 0–1 | 0–1 | 0–1 |
 | [11–14 December 2026](2026-12-14-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 |  |  |  |  |  |
 | [9–14 December 2026](2026-12-14-Ixè.html) | Ixè | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
-| [12 December 2026](2026-12-12-Tecnè.html) | Tecnè <br> Tci | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
+| [12 December 2026](2026-12-12-Tecnè.html) | Tecnè <br> Tci | 0 | 0 | 0–1 | 0–1 | 0–1 |
 | [9–11 December 2026](2026-12-11-TermometroPolitico.html) | Termometro Politico | 0 | 0 | 0 | 0 | 0 |
-| [7–11 December 2026](2026-12-11-SigmaConsulting.html) | Sigma Consulting <br> Piave | 0 | 0 | 0 | 0–1 | 0–1 |
+| [7–11 December 2026](2026-12-11-SigmaConsulting.html) | Sigma Consulting <br> Piave | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | [11 December 2026](2026-12-11-Piepoli.html) | Piepoli |  |  |  |  |  |
 | [9 December 2026](2026-12-09-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 1 | 0–1 | 0–1 | 0–1 | 0–1 |
 | [7–9 December 2026](2026-12-09-BiDiMedia.html) | BiDiMedia | 0 | 0 | 0 | 0 | 0–1 |
@@ -1392,8 +1392,8 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 80% | 100% | Last Result, Median |
-| 1 | 20% | 20% |  |
+| 0 | 83% | 100% | Last Result, Median |
+| 1 | 17% | 17% |  |
 | 2 | 0.1% | 0.1% |  |
 | 3 | 0% | 0% |  |
 
