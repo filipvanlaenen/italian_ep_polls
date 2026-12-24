@@ -10,7 +10,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 5.8% | 4.7–7.0% | 4.5–7.5% | 4.2–7.9% | 3.8–9.0% |
+| N/A | [Poll Average](average.html) | 5.8% | 4.7–7.0% | 4.5–7.5% | 4.2–7.9% | 3.8–8.9% |
 | [16–21 December 2026](2026-12-21-SWG.html) | SWG <br> La7 | 5.9% | 5.1–6.9% | 4.9–7.2% | 4.7–7.4% | 4.4–7.9% |
 | [19–21 December 2026](2026-12-21-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 5.3% | 4.6–6.1% | 4.4–6.3% | 4.3–6.5% | 4.0–6.9% |
 | [17–18 December 2026](2026-12-18-Demopolis.html) | Demopolis | 6.0% | 5.4–6.7% | 5.2–7.0% | 5.0–7.1% | 4.8–7.5% |
@@ -25,7 +25,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [9–14 December 2026](2026-12-14-Ixè.html) | Ixè | 5.0% | 4.1–6.1% | 3.9–6.5% | 3.7–6.8% | 3.3–7.3% |
 | [12 December 2026](2026-12-12-Tecnè.html) | Tecnè <br> Tci | 5.6% | 4.6–6.8% | 4.4–7.1% | 4.2–7.4% | 3.8–8.0% |
 | [9–11 December 2026](2026-12-11-TermometroPolitico.html) | Termometro Politico | 5.5% | 5.1–6.0% | 5.0–6.1% | 4.9–6.2% | 4.7–6.5% |
-| [7–11 December 2026](2026-12-11-SigmaConsulting.html) | Sigma Consulting <br> Piave | 5.5% | N/A | N/A | N/A | N/A |
+| [7–11 December 2026](2026-12-11-SigmaConsulting.html) | Sigma Consulting <br> Piave | 5.5% | 4.6–6.7% | 4.3–7.0% | 4.1–7.3% | 3.7–7.9% |
 | [11 December 2026](2026-12-11-Piepoli.html) | Piepoli | 5.0% | N/A | N/A | N/A | N/A |
 | [9 December 2026](2026-12-09-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 6.2% | 5.3–7.3% | 5.1–7.6% | 4.9–7.9% | 4.5–8.4% |
 | [7–9 December 2026](2026-12-09-BiDiMedia.html) | BiDiMedia | 5.4% | 4.6–6.4% | 4.3–6.7% | 4.2–7.0% | 3.8–7.5% |
@@ -698,11 +698,11 @@ The following table shows the probability mass function per percentage block of 
 | 1.5–2.5% | 0% | 100% |  |
 | 2.5–3.5% | 0.2% | 100% |  |
 | 3.5–4.5% | 6% | 99.8% |  |
-| 4.5–5.5% | 33% | 94% |  |
-| 5.5–6.5% | 41% | 61% | Median |
+| 4.5–5.5% | 34% | 93% |  |
+| 5.5–6.5% | 41% | 60% | Median |
 | 6.5–7.5% | 15% | 19% |  |
-| 7.5–8.5% | 4% | 5% |  |
-| 8.5–9.5% | 0.8% | 1.0% |  |
+| 7.5–8.5% | 3% | 4% |  |
+| 8.5–9.5% | 0.8% | 0.9% |  |
 | 9.5–10.5% | 0.2% | 0.2% |  |
 | 10.5–11.5% | 0% | 0% |  |
 
@@ -715,7 +715,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 5 | 4–6 | 4–6 | 3–7 | 0–7 |
+| N/A | [Poll Average](average.html) | 5 | 4–6 | 4–6 | 3–6 | 0–7 |
 | [16–21 December 2026](2026-12-21-SWG.html) | SWG <br> La7 | 5 | 5 | 5–6 | 5–6 | 4–7 |
 | [19–21 December 2026](2026-12-21-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 4 | 4–5 | 4–5 | 4–5 | 0–6 |
 | [17–18 December 2026](2026-12-18-Demopolis.html) | Demopolis | 5 | 4–6 | 4–6 | 4–6 | 4–6 |
@@ -728,9 +728,9 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [9–14 December 2026](2026-12-14-SWG.html) | SWG <br> La7 | 5 | 4–6 | 4–6 | 4–6 | 4–6 |
 | [11–14 December 2026](2026-12-14-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 |  |  |  |  |  |
 | [9–14 December 2026](2026-12-14-Ixè.html) | Ixè | 4 | 3–5 | 0–5 | 0–5 | 0–6 |
-| [12 December 2026](2026-12-12-Tecnè.html) | Tecnè <br> Tci | 4 | 3–5 | 3–6 | 3–6 | 0–7 |
+| [12 December 2026](2026-12-12-Tecnè.html) | Tecnè <br> Tci | 5 | 3–5 | 3–6 | 3–6 | 0–7 |
 | [9–11 December 2026](2026-12-11-TermometroPolitico.html) | Termometro Politico | 5 | 4–5 | 4–5 | 4–5 | 4–5 |
-| [7–11 December 2026](2026-12-11-SigmaConsulting.html) | Sigma Consulting <br> Piave |  |  |  |  |  |
+| [7–11 December 2026](2026-12-11-SigmaConsulting.html) | Sigma Consulting <br> Piave | 5 | 4–6 | 4–6 | 3–6 | 0–6 |
 | [11 December 2026](2026-12-11-Piepoli.html) | Piepoli |  |  |  |  |  |
 | [9 December 2026](2026-12-09-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 5 | 4–7 | 4–7 | 4–7 | 4–7 |
 | [7–9 December 2026](2026-12-09-BiDiMedia.html) | BiDiMedia | 4 | 4 | 4 | 4–5 | 4–6 |
@@ -1400,14 +1400,14 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 0.9% | 100% | Last Result |
-| 1 | 0% | 99.1% |  |
-| 2 | 0% | 99.1% |  |
-| 3 | 3% | 99.1% |  |
-| 4 | 36% | 96% |  |
-| 5 | 38% | 60% | Median |
-| 6 | 19% | 21% |  |
-| 7 | 2% | 3% |  |
+| 0 | 1.0% | 100% | Last Result |
+| 1 | 0% | 99.0% |  |
+| 2 | 0% | 99.0% |  |
+| 3 | 2% | 99.0% |  |
+| 4 | 36% | 97% |  |
+| 5 | 39% | 61% | Median |
+| 6 | 19% | 22% |  |
+| 7 | 2% | 2% |  |
 | 8 | 0.1% | 0.1% |  |
 | 9 | 0% | 0% |  |
 

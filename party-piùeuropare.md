@@ -25,7 +25,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [9–14 December 2026](2026-12-14-Ixè.html) | Ixè | 0.0% | N/A | N/A | N/A | N/A |
 | [12 December 2026](2026-12-12-Tecnè.html) | Tecnè <br> Tci | 1.1% | 0.8–1.8% | 0.7–2.0% | 0.6–2.1% | 0.5–2.5% |
 | [9–11 December 2026](2026-12-11-TermometroPolitico.html) | Termometro Politico | 1.4% | 1.2–1.7% | 1.1–1.7% | 1.1–1.8% | 1.0–1.9% |
-| [7–11 December 2026](2026-12-11-SigmaConsulting.html) | Sigma Consulting <br> Piave | 1.5% | N/A | N/A | N/A | N/A |
+| [7–11 December 2026](2026-12-11-SigmaConsulting.html) | Sigma Consulting <br> Piave | 1.5% | 1.1–2.2% | 1.0–2.4% | 0.9–2.6% | 0.7–3.0% |
 | [11 December 2026](2026-12-11-Piepoli.html) | Piepoli | 1.0% | N/A | N/A | N/A | N/A |
 | [9 December 2026](2026-12-09-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 1.2% | 0.9–1.8% | 0.8–1.9% | 0.7–2.1% | 0.5–2.4% |
 | [7–9 December 2026](2026-12-09-BiDiMedia.html) | BiDiMedia | 1.0% | 0.7–1.5% | 0.6–1.7% | 0.5–1.8% | 0.4–2.1% |
@@ -693,10 +693,10 @@ The following table shows the probability mass function per percentage block of 
 
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
-| 0.0–0.5% | 1.2% | 100% | Last Result |
-| 0.5–1.5% | 73% | 98.8% | Median |
-| 1.5–2.5% | 25% | 26% |  |
-| 2.5–3.5% | 0.8% | 0.8% |  |
+| 0.0–0.5% | 1.1% | 100% | Last Result |
+| 0.5–1.5% | 71% | 98.9% | Median |
+| 1.5–2.5% | 27% | 28% |  |
+| 2.5–3.5% | 1.0% | 1.0% |  |
 | 3.5–4.5% | 0% | 0% |  |
 
 
@@ -723,7 +723,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [9–14 December 2026](2026-12-14-Ixè.html) | Ixè |  |  |  |  |  |
 | [12 December 2026](2026-12-12-Tecnè.html) | Tecnè <br> Tci | 0 | 0 | 0 | 0 | 0 |
 | [9–11 December 2026](2026-12-11-TermometroPolitico.html) | Termometro Politico | 0 | 0 | 0 | 0 | 0 |
-| [7–11 December 2026](2026-12-11-SigmaConsulting.html) | Sigma Consulting <br> Piave |  |  |  |  |  |
+| [7–11 December 2026](2026-12-11-SigmaConsulting.html) | Sigma Consulting <br> Piave | 0 | 0 | 0 | 0 | 0 |
 | [11 December 2026](2026-12-11-Piepoli.html) | Piepoli |  |  |  |  |  |
 | [9 December 2026](2026-12-09-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 0 | 0 | 0 | 0 | 0 |
 | [7–9 December 2026](2026-12-09-BiDiMedia.html) | BiDiMedia | 0 | 0 | 0 | 0 | 0 |

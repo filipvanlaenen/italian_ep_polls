@@ -10,7 +10,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 6.3% | 5.2–7.9% | 4.9–8.5% | 4.7–9.0% | 4.2–9.9% |
+| N/A | [Poll Average](average.html) | 6.3% | 5.3–7.9% | 5.0–8.5% | 4.7–9.0% | 4.2–9.9% |
 | [16–21 December 2026](2026-12-21-SWG.html) | SWG <br> La7 | 5.8% | 5.0–6.8% | 4.8–7.1% | 4.6–7.3% | 4.3–7.8% |
 | [19–21 December 2026](2026-12-21-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 5.8% | 5.1–6.6% | 4.9–6.8% | 4.7–7.0% | 4.4–7.4% |
 | [17–18 December 2026](2026-12-18-Demopolis.html) | Demopolis | 6.2% | 5.5–7.0% | 5.4–7.2% | 5.2–7.3% | 4.9–7.7% |
@@ -25,7 +25,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | [9–14 December 2026](2026-12-14-Ixè.html) | Ixè | 8.2% | 7.1–9.6% | 6.8–10.0% | 6.5–10.4% | 6.0–11.1% |
 | [12 December 2026](2026-12-12-Tecnè.html) | Tecnè <br> Tci | 5.9% | 5.0–7.2% | 4.7–7.5% | 4.5–7.8% | 4.1–8.4% |
 | [9–11 December 2026](2026-12-11-TermometroPolitico.html) | Termometro Politico | 5.6% | 5.2–6.1% | 5.0–6.2% | 5.0–6.3% | 4.8–6.6% |
-| [7–11 December 2026](2026-12-11-SigmaConsulting.html) | Sigma Consulting <br> Piave | 6.8% | N/A | N/A | N/A | N/A |
+| [7–11 December 2026](2026-12-11-SigmaConsulting.html) | Sigma Consulting <br> Piave | 6.8% | 5.7–8.0% | 5.4–8.4% | 5.2–8.7% | 4.8–9.4% |
 | [11 December 2026](2026-12-11-Piepoli.html) | Piepoli | 5.6% | N/A | N/A | N/A | N/A |
 | [9 December 2026](2026-12-09-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 6.5% | 5.6–7.6% | 5.3–7.9% | 5.1–8.2% | 4.7–8.8% |
 | [7–9 December 2026](2026-12-09-BiDiMedia.html) | BiDiMedia | 6.0% | 5.1–7.1% | 4.9–7.4% | 4.7–7.7% | 4.3–8.2% |
@@ -699,9 +699,9 @@ The following table shows the probability mass function per percentage block of 
 | 2.5–3.5% | 0.1% | 100% |  |
 | 3.5–4.5% | 2% | 99.9% |  |
 | 4.5–5.5% | 17% | 98% |  |
-| 5.5–6.5% | 42% | 81% | Median |
-| 6.5–7.5% | 24% | 39% |  |
-| 7.5–8.5% | 10% | 15% |  |
+| 5.5–6.5% | 41% | 82% | Median |
+| 6.5–7.5% | 25% | 40% |  |
+| 7.5–8.5% | 11% | 15% |  |
 | 8.5–9.5% | 4% | 5% |  |
 | 9.5–10.5% | 0.9% | 1.0% |  |
 | 10.5–11.5% | 0.1% | 0.1% |  |
@@ -729,9 +729,9 @@ Last result: **0** seats (General Election of 9 June 2024)
 | [9–14 December 2026](2026-12-14-SWG.html) | SWG <br> La7 | 5 | 5–6 | 5–6 | 5–6 | 4–7 |
 | [11–14 December 2026](2026-12-14-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 |  |  |  |  |  |
 | [9–14 December 2026](2026-12-14-Ixè.html) | Ixè | 7 | 5–7 | 5–8 | 5–8 | 5–9 |
-| [12 December 2026](2026-12-12-Tecnè.html) | Tecnè <br> Tci | 5 | 4–6 | 4–7 | 4–7 | 3–7 |
+| [12 December 2026](2026-12-12-Tecnè.html) | Tecnè <br> Tci | 5 | 4–6 | 0–7 | 0–7 | 0–7 |
 | [9–11 December 2026](2026-12-11-TermometroPolitico.html) | Termometro Politico | 5 | 4–5 | 4–5 | 4–5 | 4–5 |
-| [7–11 December 2026](2026-12-11-SigmaConsulting.html) | Sigma Consulting <br> Piave |  |  |  |  |  |
+| [7–11 December 2026](2026-12-11-SigmaConsulting.html) | Sigma Consulting <br> Piave | 5 | 4–6 | 4–7 | 4–7 | 4–8 |
 | [11 December 2026](2026-12-11-Piepoli.html) | Piepoli |  |  |  |  |  |
 | [9 December 2026](2026-12-09-OnlyNumbers.html) | Only Numbers <br> Rai 1 | 5 | 5–7 | 5–7 | 4–7 | 4–7 |
 | [7–9 December 2026](2026-12-09-BiDiMedia.html) | BiDiMedia | 6 | 6 | 6–7 | 5–7 | 5–7 |
@@ -1401,15 +1401,15 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 0.8% | 100% | Last Result |
-| 1 | 0% | 99.2% |  |
-| 2 | 0% | 99.2% |  |
-| 3 | 0.1% | 99.2% |  |
-| 4 | 18% | 99.2% |  |
-| 5 | 44% | 81% | Median |
-| 6 | 25% | 37% |  |
-| 7 | 10% | 12% |  |
-| 8 | 1.4% | 1.5% |  |
+| 0 | 1.2% | 100% | Last Result |
+| 1 | 0% | 98.8% |  |
+| 2 | 0% | 98.8% |  |
+| 3 | 0.1% | 98.8% |  |
+| 4 | 17% | 98.7% |  |
+| 5 | 45% | 82% | Median |
+| 6 | 26% | 37% |  |
+| 7 | 10% | 11% |  |
+| 8 | 1.3% | 1.4% |  |
 | 9 | 0.1% | 0.1% |  |
 | 10 | 0% | 0% |  |
 
