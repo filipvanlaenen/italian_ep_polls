@@ -717,8 +717,8 @@ Last result: **0** seats (General Election of 9 June 2024)
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 5 | 4–6 | 4–6 | 3–6 | 0–7 |
 | [16–21 December 2026](2026-12-21-SWG.html) | SWG <br> La7 | 5 | 5 | 5–6 | 5–6 | 4–7 |
-| [19–21 December 2026](2026-12-21-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 4 | 4–5 | 4–5 | 4–5 | 0–6 |
-| [17–18 December 2026](2026-12-18-Demopolis.html) | Demopolis | 5 | 4–6 | 4–6 | 4–6 | 4–6 |
+| [19–21 December 2026](2026-12-21-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 4 | 4–5 | 4–6 | 4–6 | 3–6 |
+| [17–18 December 2026](2026-12-18-Demopolis.html) | Demopolis | 5 | 4–5 | 4–6 | 4–6 | 4–6 |
 | [15–17 December 2026](2026-12-17-TermometroPolitico.html) | Termometro Politico | 4 | 4–5 | 4–5 | 4–5 | 4–5 |
 | [14–17 December 2026](2026-12-17-Ipsos.html) | Ipsos <br> Corriere della Sera | 5 | 4–5 | 0–5 | 0–6 | 0–6 |
 | [15–16 December 2026](2026-12-16-Izi.html) | Izi | 4 | 4–6 | 4–6 | 4–6 | 3–7 |

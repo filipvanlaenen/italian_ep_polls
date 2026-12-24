@@ -712,8 +712,8 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 0 | 0–4 | 0–4 | 0–4 | 0–5 |
-| [16–21 December 2026](2026-12-21-SWG.html) | SWG <br> La7 | 3 | 3 | 0–3 | 0–3 | 0–4 |
-| [19–21 December 2026](2026-12-21-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 0 | 0 | 0 | 0–3 | 0–4 |
+| [16–21 December 2026](2026-12-21-SWG.html) | SWG <br> La7 | 3 | 3 | 0–3 | 0–4 | 0–4 |
+| [19–21 December 2026](2026-12-21-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 0 | 0 | 0–3 | 0–3 | 0–4 |
 | [17–18 December 2026](2026-12-18-Demopolis.html) | Demopolis | 0 | 0 | 0 | 0 | 0–3 |
 | [15–17 December 2026](2026-12-17-TermometroPolitico.html) | Termometro Politico | 0 | 0 | 0 | 0 | 0 |
 | [14–17 December 2026](2026-12-17-Ipsos.html) | Ipsos <br> Corriere della Sera | 0 | 0–4 | 0–4 | 0–4 | 0–4 |

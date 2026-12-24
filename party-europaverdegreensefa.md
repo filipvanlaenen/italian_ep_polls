@@ -713,8 +713,8 @@ Last result: **0** seats (General Election of 9 June 2024)
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 3 | 2–4 | 2–4 | 2–4 | 2–5 |
 | [16–21 December 2026](2026-12-21-SWG.html) | SWG <br> La7 | 4 | 4 | 3–4 | 3–4 | 3–4 |
-| [19–21 December 2026](2026-12-21-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 4 | 3–4 | 3–4 | 3–4 | 2–5 |
-| [17–18 December 2026](2026-12-18-Demopolis.html) | Demopolis | 3 | 3 | 2–4 | 2–4 | 2–4 |
+| [19–21 December 2026](2026-12-21-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 3 | 3–4 | 3–4 | 3–4 | 2–5 |
+| [17–18 December 2026](2026-12-18-Demopolis.html) | Demopolis | 3 | 3–4 | 2–4 | 2–4 | 2–4 |
 | [15–17 December 2026](2026-12-17-TermometroPolitico.html) | Termometro Politico | 3 | 3 | 3 | 2–3 | 2–3 |
 | [14–17 December 2026](2026-12-17-Ipsos.html) | Ipsos <br> Corriere della Sera | 3 | 3–4 | 3–4 | 2–4 | 2–5 |
 | [15–16 December 2026](2026-12-16-Izi.html) | Izi | 3 | 2–4 | 2–4 | 2–4 | 2–4 |
@@ -1399,8 +1399,8 @@ The following table shows the probability mass function per seat for the [poll a
 | 0 | 0.1% | 100% | Last Result |
 | 1 | 0.1% | 99.9% |  |
 | 2 | 13% | 99.9% |  |
-| 3 | 48% | 87% | Median |
-| 4 | 37% | 39% |  |
+| 3 | 49% | 87% | Median |
+| 4 | 36% | 38% |  |
 | 5 | 2% | 2% |  |
 | 6 | 0.2% | 0.2% |  |
 | 7 | 0% | 0% |  |

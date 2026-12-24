@@ -708,9 +708,9 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
-| [16–21 December 2026](2026-12-21-SWG.html) | SWG <br> La7 | 0 | 0 | 0 | 0 | 0 |
-| [19–21 December 2026](2026-12-21-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
-| [17–18 December 2026](2026-12-18-Demopolis.html) | Demopolis | 0 | 0 | 0–1 | 0–1 | 0–1 |
+| [16–21 December 2026](2026-12-21-SWG.html) | SWG <br> La7 | 0 | 0 | 0 | 0 | 0–1 |
+| [19–21 December 2026](2026-12-21-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 0 | 0 | 0–1 | 0–1 | 0–1 |
+| [17–18 December 2026](2026-12-18-Demopolis.html) | Demopolis | 0 | 0 | 0 | 0–1 | 0–1 |
 | [15–17 December 2026](2026-12-17-TermometroPolitico.html) | Termometro Politico | 0 | 0 | 0 | 0 | 0 |
 | [14–17 December 2026](2026-12-17-Ipsos.html) | Ipsos <br> Corriere della Sera | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
 | [15–16 December 2026](2026-12-16-Izi.html) | Izi | 0 | 0–1 | 0–1 | 0–1 | 0–1 |
@@ -1392,8 +1392,8 @@ The following table shows the probability mass function per seat for the [poll a
 
 | Number of Seats | Probability | Accumulated | Special Marks |
 |:---------------:|:-----------:|:-----------:|:-------------:|
-| 0 | 79% | 100% | Last Result, Median |
-| 1 | 21% | 21% |  |
+| 0 | 80% | 100% | Last Result, Median |
+| 1 | 20% | 20% |  |
 | 2 | 0.1% | 0.1% |  |
 | 3 | 0% | 0% |  |
 
