@@ -11,6 +11,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 20.1% | 18.4–21.9% | 17.9–22.4% | 17.4–23.0% | 16.6–24.1% |
+| [22–24 December 2026](2026-12-24-TermometroPolitico.html) | Termometro Politico | 20.0% | 19.2–20.9% | 19.0–21.1% | 18.8–21.3% | 18.4–21.7% |
 | [16–21 December 2026](2026-12-21-SWG.html) | SWG <br> La7 | 20.0% | 18.6–21.6% | 18.2–22.0% | 17.8–22.4% | 17.2–23.1% |
 | [19–21 December 2026](2026-12-21-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 19.9% | 18.6–21.2% | 18.3–21.6% | 18.0–21.9% | 17.4–22.6% |
 | [17–18 December 2026](2026-12-18-Demopolis.html) | Demopolis | 20.5% | 19.4–21.7% | 19.1–22.0% | 18.8–22.3% | 18.3–22.9% |
@@ -732,6 +733,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 17 | 15–18 | 15–19 | 14–19 | 13–20 |
+| [22–24 December 2026](2026-12-24-TermometroPolitico.html) | Termometro Politico | 17 | 16–17 | 16–17 | 16–17 | 15–18 |
 | [16–21 December 2026](2026-12-21-SWG.html) | SWG <br> La7 | 16 | 16 | 16–17 | 15–17 | 15–19 |
 | [19–21 December 2026](2026-12-21-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 16 | 16–17 | 15–17 | 15–17 | 14–18 |
 | [17–18 December 2026](2026-12-18-Demopolis.html) | Demopolis | 16 | 16–18 | 15–18 | 15–18 | 15–18 |
@@ -1431,9 +1433,9 @@ The following table shows the probability mass function per seat for the [poll a
 | 12 | 0% | 100% |  |
 | 13 | 1.0% | 100% |  |
 | 14 | 2% | 99.0% |  |
-| 15 | 17% | 97% |  |
-| 16 | 28% | 80% |  |
-| 17 | 25% | 52% | Median |
+| 15 | 15% | 97% |  |
+| 16 | 28% | 82% |  |
+| 17 | 27% | 54% | Median |
 | 18 | 19% | 27% |  |
 | 19 | 5% | 8% |  |
 | 20 | 2% | 2% |  |

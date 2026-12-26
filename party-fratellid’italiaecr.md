@@ -10,7 +10,8 @@ Last result: **0.0%** (General Election of 9 June 2024)
 
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
-| N/A | [Poll Average](average.html) | 27.7% | 25.6–29.6% | 25.1–30.2% | 24.6–30.8% | 23.6–32.1% |
+| N/A | [Poll Average](average.html) | 27.6% | 25.6–29.6% | 25.1–30.2% | 24.6–30.8% | 23.6–32.1% |
+| [22–24 December 2026](2026-12-24-TermometroPolitico.html) | Termometro Politico | 27.8% | 26.9–28.7% | 26.6–29.0% | 26.4–29.2% | 26.0–29.7% |
 | [16–21 December 2026](2026-12-21-SWG.html) | SWG <br> La7 | 28.4% | 26.8–30.1% | 26.3–30.6% | 25.9–31.0% | 25.2–31.9% |
 | [19–21 December 2026](2026-12-21-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 27.4% | 26.0–28.9% | 25.6–29.3% | 25.3–29.6% | 24.6–30.3% |
 | [17–18 December 2026](2026-12-18-Demopolis.html) | Demopolis | 28.0% | 26.7–29.3% | 26.4–29.7% | 26.1–30.0% | 25.5–30.7% |
@@ -718,11 +719,11 @@ The following table shows the probability mass function per percentage block of 
 | 21.5–22.5% | 0% | 100% |  |
 | 22.5–23.5% | 0.4% | 99.9% |  |
 | 23.5–24.5% | 2% | 99.6% |  |
-| 24.5–25.5% | 6% | 98% |  |
+| 24.5–25.5% | 7% | 98% |  |
 | 25.5–26.5% | 15% | 91% |  |
-| 26.5–27.5% | 24% | 76% |  |
-| 27.5–28.5% | 26% | 53% | Median |
-| 28.5–29.5% | 17% | 27% |  |
+| 26.5–27.5% | 25% | 76% |  |
+| 27.5–28.5% | 25% | 52% | Median |
+| 28.5–29.5% | 16% | 26% |  |
 | 29.5–30.5% | 7% | 10% |  |
 | 30.5–31.5% | 2% | 3% |  |
 | 31.5–32.5% | 0.7% | 1.0% |  |
@@ -740,6 +741,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 23 | 21–25 | 21–25 | 20–26 | 19–27 |
+| [22–24 December 2026](2026-12-24-TermometroPolitico.html) | Termometro Politico | 23 | 22–24 | 22–24 | 22–24 | 22–24 |
 | [16–21 December 2026](2026-12-21-SWG.html) | SWG <br> La7 | 23 | 23 | 23–24 | 22–25 | 21–26 |
 | [19–21 December 2026](2026-12-21-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 23 | 22–24 | 21–24 | 21–24 | 20–25 |
 | [17–18 December 2026](2026-12-18-Demopolis.html) | Demopolis | 22 | 21–23 | 21–23 | 21–24 | 20–24 |
@@ -1446,10 +1448,10 @@ The following table shows the probability mass function per seat for the [poll a
 | 19 | 1.0% | 99.9% |  |
 | 20 | 3% | 98.9% |  |
 | 21 | 10% | 96% |  |
-| 22 | 20% | 86% |  |
-| 23 | 24% | 65% | Median |
-| 24 | 17% | 41% |  |
-| 25 | 20% | 25% |  |
+| 22 | 19% | 86% |  |
+| 23 | 27% | 66% | Median |
+| 24 | 17% | 40% |  |
+| 25 | 19% | 23% |  |
 | 26 | 4% | 4% |  |
 | 27 | 0.7% | 0.9% |  |
 | 28 | 0.1% | 0.2% |  |

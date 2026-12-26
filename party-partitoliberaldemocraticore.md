@@ -11,6 +11,7 @@ Last result: **0.0%** (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:-----------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 1.2% | 0.7–1.9% | 0.6–2.1% | 0.5–2.4% | 0.3–2.9% |
+| [22–24 December 2026](2026-12-24-TermometroPolitico.html) | Termometro Politico | 0.0% | N/A | N/A | N/A | N/A |
 | [16–21 December 2026](2026-12-21-SWG.html) | SWG <br> La7 | 0.0% | N/A | N/A | N/A | N/A |
 | [19–21 December 2026](2026-12-21-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 1.1% | 0.8–1.5% | 0.8–1.7% | 0.7–1.8% | 0.6–2.0% |
 | [17–18 December 2026](2026-12-18-Demopolis.html) | Demopolis | 0.0% | N/A | N/A | N/A | N/A |
@@ -710,6 +711,7 @@ Last result: **0** seats (General Election of 9 June 2024)
 | Period     | Polling firm/Commissioner(s) | Median | 80% Confidence Interval | 90% Confidence Interval | 95% Confidence Interval | 99% Confidence Interval |
 |:----------:|:----------------:|:------:|:-----------------------:|:-----------------------:|:-----------------------:|:-----------------------:|
 | N/A | [Poll Average](average.html) | 0 | 0 | 0 | 0 | 0 |
+| [22–24 December 2026](2026-12-24-TermometroPolitico.html) | Termometro Politico |  |  |  |  |  |
 | [16–21 December 2026](2026-12-21-SWG.html) | SWG <br> La7 |  |  |  |  |  |
 | [19–21 December 2026](2026-12-21-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 0 | 0 | 0 | 0 | 0 |
 | [17–18 December 2026](2026-12-18-Demopolis.html) | Demopolis |  |  |  |  |  |

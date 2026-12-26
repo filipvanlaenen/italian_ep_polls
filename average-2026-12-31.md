@@ -10,10 +10,10 @@ The table below lists the polls on which the average is based. They are the most
 |:----------:|:----------------------------:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 | 9 June 2024 | General Election | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 | 0.0% <br> 0 |
 | N/A | Poll Average | 11–16% <br> 9–13 | N/A <br> N/A | 0–2% <br> 0 | 0–1% <br> 0 | 1–3% <br> 1–3 | 2–5% <br> 2–5 | N/A <br> N/A | 17–23% <br> 14–19 | N/A <br> N/A | 1–3% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | N/A <br> N/A | 2–5% <br> 0–4 | N/A <br> N/A | 1–4% <br> 0 | N/A <br> N/A | N/A <br> N/A | 0–2% <br> 0 | N/A <br> N/A | 1–2% <br> 0 | 5–9% <br> 3–6 | N/A <br> N/A | 25–31% <br> 20–26 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 4–8% <br> 3–7 | 5–9% <br> 4–7 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0–2% <br> 0 | 0–1% <br> 0–1 | 1–3% <br> 0 | 0–2% <br> 0 |
+| [22–24 December 2026](2026-12-24-TermometroPolitico.html) | Termometro Politico | 11–13% <br> 10–11 | N/A <br> N/A | 1% <br> 0 | N/A <br> N/A | 2–3% <br> 2 | 3–4% <br> 3–4 | N/A <br> N/A | 19–21% <br> 16–17 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | N/A <br> N/A | 2–4% <br> 0 | N/A <br> N/A | 2–3% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | 6–8% <br> 4–6 | N/A <br> N/A | 26–29% <br> 22–24 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 5–6% <br> 4–5 | 5–6% <br> 4–5 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0–1% <br> 0 | N/A <br> N/A | N/A <br> N/A |
 | [16–21 December 2026](2026-12-21-SWG.html) | SWG <br> La7 | 12–15% <br> 11–13 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–3% <br> 1–2 | 2–5% <br> 3–4 | N/A <br> N/A | 18–22% <br> 15–17 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | N/A <br> N/A | 3–5% <br> 0–4 | N/A <br> N/A | 1–3% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | 6–9% <br> 4–5 | N/A <br> N/A | 26–31% <br> 22–25 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 5–7% <br> 5–6 | 5–7% <br> 4–6 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0–1% <br> 0 | N/A <br> N/A | 1–2% <br> 0 |
 | [19–21 December 2026](2026-12-21-Quorum–YouTrend.html) | Quorum – YouTrend <br> Sky TG24 | 12–16% <br> 10–13 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 2–3% <br> 2–3 | 3–5% <br> 3–4 | N/A <br> N/A | 18–22% <br> 15–17 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 2–4% <br> 0–3 | N/A <br> N/A | 2–4% <br> 0 | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | N/A <br> N/A | N/A <br> N/A | 6–8% <br> 4–6 | N/A <br> N/A | 25–30% <br> 21–24 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 4–6% <br> 4–6 | 5–7% <br> 4–6 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | 0–1% <br> 0–1 | N/A <br> N/A | N/A <br> N/A |
 | [17–18 December 2026](2026-12-18-Demopolis.html) | Demopolis | 12–15% <br> 10–12 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 2–3% <br> 1–3 | 3–4% <br> 2–4 | N/A <br> N/A | 19–22% <br> 15–18 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 2–4% <br> 0 | N/A <br> N/A | 2–3% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 6–8% <br> 4–5 | N/A <br> N/A | 26–30% <br> 21–24 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 5–7% <br> 4–6 | 5–7% <br> 4–6 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0–1% <br> 0–1 | N/A <br> N/A | N/A <br> N/A |
-| [15–17 December 2026](2026-12-17-TermometroPolitico.html) | Termometro Politico | 12–14% <br> 10–11 | N/A <br> N/A | 1% <br> 0 | N/A <br> N/A | 2–3% <br> 2 | 3–4% <br> 2–3 | N/A <br> N/A | 19–21% <br> 15–18 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | N/A <br> N/A | 3–4% <br> 0 | N/A <br> N/A | 2–3% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1% <br> 0 | 6–8% <br> 4–5 | N/A <br> N/A | 27–30% <br> 22–25 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 5–6% <br> 4–5 | 5–7% <br> 4–5 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0–1% <br> 0 | N/A <br> N/A | N/A <br> N/A |
 | [14–17 December 2026](2026-12-17-Ipsos.html) | Ipsos <br> Corriere della Sera | 13–18% <br> 12–14 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–3% <br> 1–3 | 2–5% <br> 2–4 | N/A <br> N/A | 16–21% <br> 13–18 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–3% <br> 0 | N/A <br> N/A | 3–5% <br> 0–4 | N/A <br> N/A | 1–3% <br> 0 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0–2% <br> 0 | 5–8% <br> 4–6 | N/A <br> N/A | 24–30% <br> 20–25 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 4–7% <br> 0–5 | 6–10% <br> 5–7 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0–1% <br> 0–1 | N/A <br> N/A | 0–2% <br> 0 |
 | [15–16 December 2026](2026-12-16-Izi.html) | Izi | 13–17% <br> 11–15 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–3% <br> 1–3 | 2–4% <br> 2–5 | N/A <br> N/A | 17–22% <br> 14–19 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | N/A <br> N/A | 3–5% <br> 0–4 | N/A <br> N/A | 2–4% <br> 0–4 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–2% <br> 0 | 5–8% <br> 3–6 | N/A <br> N/A | 25–31% <br> 21–27 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 4–7% <br> 4–6 | 5–8% <br> 5–7 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0–1% <br> 0–1 | 0–2% <br> 0 | 1–2% <br> 0 |
 | [14–15 December 2026](2026-12-15-Piepoli.html) | Piepoli | 9–15% <br> 8–14 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 1–4% <br> 1–3 | 2–6% <br> 2–6 | N/A <br> N/A | 17–24% <br> 15–20 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0–2% <br> 0 | N/A <br> N/A | 2–5% <br> 0–4 | N/A <br> N/A | 2–4% <br> 0 | N/A <br> N/A | N/A <br> N/A | 1–3% <br> 0 | N/A <br> N/A | 1–3% <br> 0 | 3–7% <br> 0–5 | N/A <br> N/A | 25–33% <br> 22–27 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 5–10% <br> 5–7 | 4–8% <br> 4–6 | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | N/A <br> N/A | 0–2% <br> 0–1 | N/A <br> N/A | 1–3% <br> 0 |
@@ -91,7 +91,7 @@ Only polls for which at least the sample size has been published are included in
 | <a href="#pace-terra-dignità-(gue/ngl)">Pace Terra Dignità (GUE/NGL)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#partito-della-rifondazione-comunista-(gue/ngl)">Partito della Rifondazione Comunista (GUE/NGL)</a> | 0.0% | 0.9% | 0.7–1.3% |0.6–1.4% | 0.5–1.6% | 0.4–1.9% |
 | <a href="#potere-al-popolo-(gue/ngl)">Potere al Popolo (GUE/NGL)</a> | 0.0% | 0.6% | 0.3–0.9% |0.3–1.0% | 0.2–1.2% | 0.2–1.4% |
-| <a href="#sinistra-italiana-(gue/ngl)">Sinistra Italiana (GUE/NGL)</a> | 0.0% | 2.2% | 1.7–2.9% |1.5–3.2% | 1.4–3.4% | 1.2–3.9% |
+| <a href="#sinistra-italiana-(gue/ngl)">Sinistra Italiana (GUE/NGL)</a> | 0.0% | 2.3% | 1.7–2.9% |1.5–3.2% | 1.4–3.4% | 1.2–3.9% |
 | <a href="#europa-verde-(greens/efa)">Europa Verde (Greens/EFA)</a> | 0.0% | 3.4% | 2.7–4.3% |2.5–4.5% | 2.4–4.8% | 2.0–5.4% |
 | <a href="#alleanza-verdi-e-sinistra-(greens/efa)">Alleanza Verdi e Sinistra (Greens/EFA)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#partito-democratico-(s&d)">Partito Democratico (S&D)</a> | 0.0% | 20.1% | 18.4–21.9% |17.9–22.4% | 17.4–23.0% | 16.6–24.1% |
@@ -102,7 +102,7 @@ Only polls for which at least the sample size has been published are included in
 | <a href="#civica-popolare-(re)">Civica Popolare (RE)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#più-europa-(re)">Più Europa (RE)</a> | 0.0% | 1.3% | 0.8–1.9% |0.7–2.1% | 0.6–2.3% | 0.5–2.7% |
 | <a href="#più-europa–italia-viva-(re)">Più Europa–Italia Viva (RE)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
-| <a href="#azione-(re)">Azione (RE)</a> | 0.0% | 3.2% | 2.4–4.3% |2.2–4.7% | 2.0–5.0% | 1.6–5.6% |
+| <a href="#azione-(re)">Azione (RE)</a> | 0.0% | 3.3% | 2.4–4.3% |2.2–4.7% | 2.0–5.0% | 1.6–5.6% |
 | <a href="#azione–partito-liberaldemocratico-(re)">Azione–Partito Liberaldemocratico (RE)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#italia-viva-(re)">Italia Viva (RE)</a> | 0.0% | 2.4% | 1.7–3.1% |1.6–3.4% | 1.4–3.6% | 1.2–4.2% |
 | <a href="#più-europa–azione-(re)">Più Europa–Azione (RE)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
@@ -112,12 +112,12 @@ Only polls for which at least the sample size has been published are included in
 | <a href="#noi-moderati-(epp)">Noi Moderati (EPP)</a> | 0.0% | 1.3% | 0.8–2.0% |0.7–2.3% | 0.6–2.5% | 0.5–3.1% |
 | <a href="#forza-italia-(epp)">Forza Italia (EPP)</a> | 0.0% | 7.0% | 5.8–8.3% |5.3–8.8% | 4.8–9.1% | 3.8–9.9% |
 | <a href="#südtiroler-volkspartei-(epp)">Südtiroler Volkspartei (EPP)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
-| <a href="#fratelli-d’italia-(ecr)">Fratelli d’Italia (ECR)</a> | 0.0% | 27.7% | 25.6–29.6% |25.1–30.2% | 24.6–30.8% | 23.6–32.1% |
+| <a href="#fratelli-d’italia-(ecr)">Fratelli d’Italia (ECR)</a> | 0.0% | 27.6% | 25.6–29.6% |25.1–30.2% | 24.6–30.8% | 23.6–32.1% |
 | <a href="#noi-con-l’italia-(ecr)">Noi con l’Italia (ECR)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#cambiamo!-(ecr)">Cambiamo! (ECR)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#coraggio-italia-(ecr)">Coraggio Italia (ECR)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
-| <a href="#lega-nord-(pfe)">Lega Nord (PfE)</a> | 0.0% | 5.8% | 4.7–7.0% |4.5–7.5% | 4.2–7.9% | 3.8–8.9% |
-| <a href="#futuro-nazionale-(esn)">Futuro Nazionale (ESN)</a> | 0.0% | 6.3% | 5.3–7.9% |5.0–8.5% | 4.7–9.0% | 4.2–9.9% |
+| <a href="#lega-nord-(pfe)">Lega Nord (PfE)</a> | 0.0% | 5.7% | 4.7–7.0% |4.5–7.5% | 4.2–7.9% | 3.8–8.9% |
+| <a href="#futuro-nazionale-(esn)">Futuro Nazionale (ESN)</a> | 0.0% | 6.3% | 5.2–7.9% |4.9–8.5% | 4.7–9.0% | 4.2–9.9% |
 | <a href="#casapound-italia-(ni)">CasaPound Italia (NI)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#democrazia-sovrana-e-popolare-(ni)">Democrazia Sovrana e Popolare (NI)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
 | <a href="#impegno-civico-(ni)">Impegno Civico (NI)</a> | 0.0% | N/A | N/A |N/A | N/A | N/A |
@@ -132,19 +132,6 @@ Only polls for which at least the sample size has been published are included in
 | <a href="#progetto-civico-italia-(*)">Progetto Civico Italia (*)</a> | 0.0% | 1.3% | 0.8–2.2% |0.7–2.4% | 0.6–2.7% | 0.4–3.2% |
 | <a href="#sud-chiama-nord-(*)">Sud chiama Nord (*)</a> | 0.0% | 1.2% | 0.7–2.0% |0.6–2.2% | 0.5–2.5% | 0.4–3.1% |
 
-### Sud chiama Nord (*)
-
-*For a full overview of the results for this party, see the [Sud chiama Nord (*)](party-sudchiamanord.html) page.*
-
-| Voting Intentions | Probability | Accumulated | Special Marks |
-|:-----------------:|:-----------:|:-----------:|:-------------:|
-| 0.0–0.5% | 3% | 100% | Last Result |
-| 0.5–1.5% | 72% | 97% | Median |
-| 1.5–2.5% | 23% | 25% |  |
-| 2.5–3.5% | 2% | 2% |  |
-| 3.5–4.5% | 0.2% | 0.2% |  |
-| 4.5–5.5% | 0% | 0% |  |
-
 ### Noi Moderati (EPP)
 
 *For a full overview of the results for this party, see the [Noi Moderati (EPP)](party-noimoderatiepp.html) page.*
@@ -152,8 +139,8 @@ Only polls for which at least the sample size has been published are included in
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 1.1% | 100% | Last Result |
-| 0.5–1.5% | 69% | 98.9% | Median |
-| 1.5–2.5% | 28% | 30% |  |
+| 0.5–1.5% | 68% | 98.9% | Median |
+| 1.5–2.5% | 28% | 31% |  |
 | 2.5–3.5% | 2% | 2% |  |
 | 3.5–4.5% | 0.1% | 0.1% |  |
 | 4.5–5.5% | 0% | 0% |  |
@@ -166,7 +153,7 @@ Only polls for which at least the sample size has been published are included in
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
 | 0.5–1.5% | 5% | 100% |  |
-| 1.5–2.5% | 58% | 95% | Median |
+| 1.5–2.5% | 59% | 95% | Median |
 | 2.5–3.5% | 34% | 37% |  |
 | 3.5–4.5% | 3% | 3% |  |
 | 4.5–5.5% | 0.1% | 0.2% |  |
@@ -179,8 +166,8 @@ Only polls for which at least the sample size has been published are included in
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 1.1% | 100% | Last Result |
-| 0.5–1.5% | 71% | 98.9% | Median |
-| 1.5–2.5% | 27% | 28% |  |
+| 0.5–1.5% | 69% | 98.9% | Median |
+| 1.5–2.5% | 29% | 30% |  |
 | 2.5–3.5% | 1.0% | 1.0% |  |
 | 3.5–4.5% | 0% | 0% |  |
 
@@ -215,11 +202,11 @@ Only polls for which at least the sample size has been published are included in
 | 21.5–22.5% | 0% | 100% |  |
 | 22.5–23.5% | 0.4% | 99.9% |  |
 | 23.5–24.5% | 2% | 99.6% |  |
-| 24.5–25.5% | 6% | 98% |  |
+| 24.5–25.5% | 7% | 98% |  |
 | 25.5–26.5% | 15% | 91% |  |
-| 26.5–27.5% | 24% | 76% |  |
-| 27.5–28.5% | 26% | 53% | Median |
-| 28.5–29.5% | 17% | 27% |  |
+| 26.5–27.5% | 25% | 76% |  |
+| 27.5–28.5% | 25% | 52% | Median |
+| 28.5–29.5% | 16% | 26% |  |
 | 29.5–30.5% | 7% | 10% |  |
 | 30.5–31.5% | 2% | 3% |  |
 | 31.5–32.5% | 0.7% | 1.0% |  |
@@ -234,7 +221,7 @@ Only polls for which at least the sample size has been published are included in
 | Voting Intentions | Probability | Accumulated | Special Marks |
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 39% | 100% | Last Result |
-| 0.5–1.5% | 60% | 61% | Median |
+| 0.5–1.5% | 61% | 61% | Median |
 | 1.5–2.5% | 0.7% | 0.7% |  |
 | 2.5–3.5% | 0% | 0% |  |
 
@@ -292,7 +279,7 @@ Only polls for which at least the sample size has been published are included in
 | 9.5–10.5% | 2% | 99.7% |  |
 | 10.5–11.5% | 8% | 98% |  |
 | 11.5–12.5% | 22% | 90% |  |
-| 12.5–13.5% | 29% | 68% | Median |
+| 12.5–13.5% | 29% | 67% | Median |
 | 13.5–14.5% | 21% | 39% |  |
 | 14.5–15.5% | 11% | 18% |  |
 | 15.5–16.5% | 5% | 7% |  |
@@ -311,8 +298,8 @@ Only polls for which at least the sample size has been published are included in
 | 1.5–2.5% | 0% | 100% |  |
 | 2.5–3.5% | 0.1% | 100% |  |
 | 3.5–4.5% | 2% | 99.9% |  |
-| 4.5–5.5% | 17% | 98% |  |
-| 5.5–6.5% | 41% | 82% | Median |
+| 4.5–5.5% | 19% | 98% |  |
+| 5.5–6.5% | 40% | 80% | Median |
 | 6.5–7.5% | 25% | 40% |  |
 | 7.5–8.5% | 11% | 15% |  |
 | 8.5–9.5% | 4% | 5% |  |
@@ -332,8 +319,8 @@ Only polls for which at least the sample size has been published are included in
 | 2.5–3.5% | 0.2% | 100% |  |
 | 3.5–4.5% | 2% | 99.8% |  |
 | 4.5–5.5% | 5% | 98% |  |
-| 5.5–6.5% | 23% | 93% |  |
-| 6.5–7.5% | 42% | 70% | Median |
+| 5.5–6.5% | 22% | 93% |  |
+| 6.5–7.5% | 42% | 71% | Median |
 | 7.5–8.5% | 22% | 29% |  |
 | 8.5–9.5% | 6% | 7% |  |
 | 9.5–10.5% | 1.0% | 1.1% |  |
@@ -380,8 +367,8 @@ Only polls for which at least the sample size has been published are included in
 | 1.5–2.5% | 0% | 100% |  |
 | 2.5–3.5% | 0.2% | 100% |  |
 | 3.5–4.5% | 6% | 99.8% |  |
-| 4.5–5.5% | 34% | 93% |  |
-| 5.5–6.5% | 41% | 60% | Median |
+| 4.5–5.5% | 35% | 93% |  |
+| 5.5–6.5% | 40% | 58% | Median |
 | 6.5–7.5% | 15% | 19% |  |
 | 7.5–8.5% | 3% | 4% |  |
 | 8.5–9.5% | 0.8% | 0.9% |  |
@@ -396,12 +383,36 @@ Only polls for which at least the sample size has been published are included in
 |:-----------------:|:-----------:|:-----------:|:-------------:|
 | 0.0–0.5% | 0% | 100% | Last Result |
 | 0.5–1.5% | 0% | 100% |  |
-| 1.5–2.5% | 6% | 100% |  |
-| 2.5–3.5% | 53% | 94% | Median |
-| 3.5–4.5% | 36% | 41% |  |
+| 1.5–2.5% | 5% | 100% |  |
+| 2.5–3.5% | 52% | 94% | Median |
+| 3.5–4.5% | 37% | 42% |  |
 | 4.5–5.5% | 5% | 5% |  |
 | 5.5–6.5% | 0.3% | 0.4% |  |
 | 6.5–7.5% | 0% | 0% |  |
+
+### Partito della Rifondazione Comunista (GUE/NGL)
+
+*For a full overview of the results for this party, see the [Partito della Rifondazione Comunista (GUE/NGL)](party-partitodellarifondazionecomunistaguengl.html) page.*
+
+| Voting Intentions | Probability | Accumulated | Special Marks |
+|:-----------------:|:-----------:|:-----------:|:-------------:|
+| 0.0–0.5% | 3% | 100% | Last Result |
+| 0.5–1.5% | 95% | 97% | Median |
+| 1.5–2.5% | 3% | 3% |  |
+| 2.5–3.5% | 0% | 0% |  |
+
+### Sud chiama Nord (*)
+
+*For a full overview of the results for this party, see the [Sud chiama Nord (*)](party-sudchiamanord.html) page.*
+
+| Voting Intentions | Probability | Accumulated | Special Marks |
+|:-----------------:|:-----------:|:-----------:|:-------------:|
+| 0.0–0.5% | 3% | 100% | Last Result |
+| 0.5–1.5% | 72% | 97% | Median |
+| 1.5–2.5% | 23% | 25% |  |
+| 2.5–3.5% | 2% | 2% |  |
+| 3.5–4.5% | 0.2% | 0.2% |  |
+| 4.5–5.5% | 0% | 0% |  |
 
 ### Partito Liberaldemocratico (RE)
 
@@ -425,17 +436,6 @@ Only polls for which at least the sample size has been published are included in
 | 0.0–0.5% | 37% | 100% | Last Result |
 | 0.5–1.5% | 55% | 63% | Median |
 | 1.5–2.5% | 8% | 8% |  |
-| 2.5–3.5% | 0% | 0% |  |
-
-### Partito della Rifondazione Comunista (GUE/NGL)
-
-*For a full overview of the results for this party, see the [Partito della Rifondazione Comunista (GUE/NGL)](party-partitodellarifondazionecomunistaguengl.html) page.*
-
-| Voting Intentions | Probability | Accumulated | Special Marks |
-|:-----------------:|:-----------:|:-----------:|:-------------:|
-| 0.0–0.5% | 3% | 100% | Last Result |
-| 0.5–1.5% | 95% | 97% | Median |
-| 1.5–2.5% | 3% | 3% |  |
 | 2.5–3.5% | 0% | 0% |  |
 
 ### Progetto Civico Italia (*)
@@ -549,8 +549,8 @@ Only polls for which at least the sample size has been published are included in
 | 7 | 0.1% | 100% |  |
 | 8 | 0.8% | 99.9% |  |
 | 9 | 4% | 99.2% |  |
-| 10 | 23% | 95% |  |
-| 11 | 33% | 72% | Median |
+| 10 | 22% | 95% |  |
+| 11 | 33% | 73% | Median |
 | 12 | 28% | 40% |  |
 | 13 | 10% | 12% |  |
 | 14 | 2% | 2% |  |
@@ -609,8 +609,8 @@ Only polls for which at least the sample size has been published are included in
 | 0 | 0.1% | 100% | Last Result |
 | 1 | 0% | 99.9% |  |
 | 2 | 8% | 99.9% |  |
-| 3 | 47% | 92% | Median |
-| 4 | 39% | 44% |  |
+| 3 | 46% | 92% | Median |
+| 4 | 40% | 46% |  |
 | 5 | 5% | 6% |  |
 | 6 | 0.4% | 0.4% |  |
 | 7 | 0% | 0% |  |
@@ -644,9 +644,9 @@ Only polls for which at least the sample size has been published are included in
 | 12 | 0% | 100% |  |
 | 13 | 1.0% | 100% |  |
 | 14 | 2% | 99.0% |  |
-| 15 | 17% | 97% |  |
-| 16 | 28% | 80% |  |
-| 17 | 25% | 52% | Median |
+| 15 | 15% | 97% |  |
+| 16 | 28% | 82% |  |
+| 17 | 27% | 54% | Median |
 | 18 | 19% | 27% |  |
 | 19 | 5% | 8% |  |
 | 20 | 2% | 2% |  |
@@ -791,8 +791,8 @@ Only polls for which at least the sample size has been published are included in
 | 1 | 0% | 99.3% |  |
 | 2 | 0% | 99.3% |  |
 | 3 | 2% | 99.2% |  |
-| 4 | 18% | 97% |  |
-| 5 | 56% | 79% | Median |
+| 4 | 21% | 97% |  |
+| 5 | 53% | 76% | Median |
 | 6 | 21% | 23% |  |
 | 7 | 2% | 2% |  |
 | 8 | 0.2% | 0.3% |  |
@@ -834,10 +834,10 @@ Only polls for which at least the sample size has been published are included in
 | 19 | 1.0% | 99.9% |  |
 | 20 | 3% | 98.9% |  |
 | 21 | 10% | 96% |  |
-| 22 | 20% | 86% |  |
-| 23 | 24% | 65% | Median |
-| 24 | 17% | 41% |  |
-| 25 | 20% | 25% |  |
+| 22 | 19% | 86% |  |
+| 23 | 27% | 66% | Median |
+| 24 | 17% | 40% |  |
+| 25 | 19% | 23% |  |
 | 26 | 4% | 4% |  |
 | 27 | 0.7% | 0.9% |  |
 | 28 | 0.1% | 0.2% |  |
@@ -875,7 +875,7 @@ Only polls for which at least the sample size has been published are included in
 | 2 | 0% | 99.2% |  |
 | 3 | 2% | 99.2% |  |
 | 4 | 35% | 97% |  |
-| 5 | 43% | 63% | Median |
+| 5 | 42% | 62% | Median |
 | 6 | 17% | 20% |  |
 | 7 | 2% | 3% |  |
 | 8 | 0.2% | 0.2% |  |
@@ -893,8 +893,8 @@ Only polls for which at least the sample size has been published are included in
 | 1 | 0% | 99.4% |  |
 | 2 | 0% | 99.4% |  |
 | 3 | 0.4% | 99.4% |  |
-| 4 | 12% | 99.0% |  |
-| 5 | 50% | 87% | Median |
+| 4 | 13% | 99.0% |  |
+| 5 | 50% | 86% | Median |
 | 6 | 24% | 37% |  |
 | 7 | 11% | 13% |  |
 | 8 | 1.0% | 1.1% |  |
@@ -1046,10 +1046,10 @@ Only polls for which at least the sample size has been published are included in
 | 19 | 1.0% | 99.9% |  |
 | 20 | 3% | 98.9% |  |
 | 21 | 10% | 96% |  |
-| 22 | 20% | 86% |  |
-| 23 | 24% | 65% | Median |
-| 24 | 17% | 41% |  |
-| 25 | 20% | 25% |  |
+| 22 | 19% | 86% |  |
+| 23 | 27% | 66% | Median |
+| 24 | 17% | 40% |  |
+| 25 | 19% | 23% |  |
 | 26 | 4% | 4% |  |
 | 27 | 0.7% | 0.9% |  |
 | 28 | 0.1% | 0.2% |  |
@@ -1077,9 +1077,9 @@ Only polls for which at least the sample size has been published are included in
 | 12 | 0% | 100% |  |
 | 13 | 1.0% | 100% |  |
 | 14 | 2% | 99.0% |  |
-| 15 | 17% | 97% |  |
-| 16 | 28% | 80% |  |
-| 17 | 25% | 52% | Median |
+| 15 | 15% | 97% |  |
+| 16 | 28% | 82% |  |
+| 17 | 27% | 54% | Median |
 | 18 | 19% | 27% |  |
 | 19 | 5% | 8% |  |
 | 20 | 2% | 2% |  |
@@ -1104,9 +1104,9 @@ Only polls for which at least the sample size has been published are included in
 | 8 | 0% | 100% |  |
 | 9 | 0.2% | 100% |  |
 | 10 | 1.1% | 99.8% |  |
-| 11 | 4% | 98.6% |  |
-| 12 | 30% | 94% |  |
-| 13 | 29% | 65% | Median |
+| 11 | 4% | 98.7% |  |
+| 12 | 29% | 94% |  |
+| 13 | 30% | 65% | Median |
 | 14 | 27% | 35% |  |
 | 15 | 6% | 8% |  |
 | 16 | 2% | 2% |  |
@@ -1125,8 +1125,8 @@ Only polls for which at least the sample size has been published are included in
 | 2 | 0% | 99.3% |  |
 | 3 | 0% | 99.3% |  |
 | 4 | 2% | 99.2% |  |
-| 5 | 18% | 97% | Median |
-| 6 | 56% | 79% |  |
+| 5 | 21% | 97% | Median |
+| 6 | 53% | 76% |  |
 | 7 | 21% | 23% |  |
 | 8 | 2% | 2% |  |
 | 9 | 0.2% | 0.3% |  |
@@ -1142,8 +1142,8 @@ Only polls for which at least the sample size has been published are included in
 | 1 | 0% | 99.4% |  |
 | 2 | 0% | 99.4% |  |
 | 3 | 0.4% | 99.4% |  |
-| 4 | 12% | 99.0% |  |
-| 5 | 50% | 87% | Median |
+| 4 | 13% | 99.0% |  |
+| 5 | 50% | 86% | Median |
 | 6 | 24% | 37% |  |
 | 7 | 11% | 13% |  |
 | 8 | 1.0% | 1.1% |  |
@@ -1161,7 +1161,7 @@ Only polls for which at least the sample size has been published are included in
 | 2 | 0% | 99.2% |  |
 | 3 | 2% | 99.2% |  |
 | 4 | 35% | 97% |  |
-| 5 | 43% | 63% | Median |
+| 5 | 42% | 62% | Median |
 | 6 | 17% | 20% |  |
 | 7 | 2% | 3% |  |
 | 8 | 0.2% | 0.2% |  |
@@ -1176,8 +1176,8 @@ Only polls for which at least the sample size has been published are included in
 | 0 | 0.1% | 100% | Last Result |
 | 1 | 0% | 99.9% |  |
 | 2 | 8% | 99.9% |  |
-| 3 | 47% | 92% | Median |
-| 4 | 39% | 44% |  |
+| 3 | 46% | 92% | Median |
+| 4 | 40% | 46% |  |
 | 5 | 5% | 6% |  |
 | 6 | 0.4% | 0.4% |  |
 | 7 | 0% | 0% |  |
