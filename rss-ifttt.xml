@@ -6,6 +6,30 @@
     <description>All Registered Polls for the European Parliament</description>
     <pubDate>Sun, 21 Jul 2024 15:49:56 +0200</pubDate>
     <item>
+      <title>Opinion Poll by Termometro Politico, 22–24 December 2026 – Seating Plan Projection</title>
+      <link>null/2026-12-24-TermometroPolitico.html#seating-plan</link>
+      <description><![CDATA[Seating plan projection for the European Parliament<br/>39 seats needed for a majority<br/>Opinion poll by Termometro Politico, 22–24 December 2026<br/>Details on null/2026-12-24-TermometroPolitico.html<br/><img src="null/2026-12-24-TermometroPolitico-seating-plan.png"/>]]></description>
+      <enclosure url="null/2026-12-24-TermometroPolitico-seating-plan.png" length="451988" type="image/png"/>
+      <pubDate>Fri, 25 Dec 2026 17:54:04 +0100</pubDate>
+      <dc:date>2026-12-25T17:54:04.88548702+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by Termometro Politico, 22–24 December 2026 – Seat Projections</title>
+      <link>null/2026-12-24-TermometroPolitico.html#seats</link>
+      <description><![CDATA[Seat projections for the European Parliament<br/>39 seats needed for a majority<br/>Opinion poll by Termometro Politico, 22–24 December 2026<br/>Details on null/2026-12-24-TermometroPolitico.html<br/><img src="null/2026-12-24-TermometroPolitico-seats.png"/>]]></description>
+      <enclosure url="null/2026-12-24-TermometroPolitico-seats.png" length="268546" type="image/png"/>
+      <pubDate>Fri, 25 Dec 2026 17:54:04 +0100</pubDate>
+      <dc:date>2026-12-25T17:54:04.88548702+01:00</dc:date>
+    </item>
+    <item>
+      <title>Opinion Poll by Termometro Politico, 22–24 December 2026 – Voting Intentions</title>
+      <link>null/2026-12-24-TermometroPolitico.html</link>
+      <description><![CDATA[Voting intentions for the European Parliament<br/>Opinion poll by Termometro Politico, 22–24 December 2026<br/>Details on null/2026-12-24-TermometroPolitico.html<br/><img src="null/2026-12-24-TermometroPolitico.png"/>]]></description>
+      <enclosure url="null/2026-12-24-TermometroPolitico.png" length="353583" type="image/png"/>
+      <pubDate>Fri, 25 Dec 2026 17:54:04 +0100</pubDate>
+      <dc:date>2026-12-25T17:54:04.88548702+01:00</dc:date>
+    </item>
+    <item>
       <title>Opinion Poll by Quorum – YouTrend for Sky TG24, 19–21 December 2026 – Seating Plan Projection</title>
       <link>null/2026-12-21-Quorum–YouTrend.html#seating-plan</link>
       <description><![CDATA[Seating plan projection for the European Parliament<br/>39 seats needed for a majority<br/>Opinion poll by Quorum – YouTrend for Sky TG24, 19–21 December 2026<br/>Details on null/2026-12-21-Quorum–YouTrend.html<br/><img src="null/2026-12-21-Quorum–YouTrend-seating-plan.png"/>]]></description>
@@ -628,30 +652,6 @@
       <enclosure url="null/2026-11-25-Eumetra.png" length="384293" type="image/png"/>
       <pubDate>Tue, 15 Dec 2026 19:23:04 +0100</pubDate>
       <dc:date>2026-12-15T19:23:04.473543201+01:00</dc:date>
-    </item>
-    <item>
-      <title>Opinion Poll by Lab21 for Il Riformista, 18–24 November 2026 – Seating Plan Projection</title>
-      <link>null/2026-11-24-Lab21.html#seating-plan</link>
-      <description><![CDATA[Seating plan projection for the European Parliament<br/>39 seats needed for a majority<br/>Opinion poll by Lab21 for Il Riformista, 18–24 November 2026<br/>Details on null/2026-11-24-Lab21.html<br/><img src="null/2026-11-24-Lab21-seating-plan.png"/>]]></description>
-      <enclosure url="null/2026-11-24-Lab21-seating-plan.png" length="468338" type="image/png"/>
-      <pubDate>Tue, 15 Dec 2026 20:00:29 +0100</pubDate>
-      <dc:date>2026-12-15T20:00:29.23657838+01:00</dc:date>
-    </item>
-    <item>
-      <title>Opinion Poll by Lab21 for Il Riformista, 18–24 November 2026 – Seat Projections</title>
-      <link>null/2026-11-24-Lab21.html#seats</link>
-      <description><![CDATA[Seat projections for the European Parliament<br/>39 seats needed for a majority<br/>Opinion poll by Lab21 for Il Riformista, 18–24 November 2026<br/>Details on null/2026-11-24-Lab21.html<br/><img src="null/2026-11-24-Lab21-seats.png"/>]]></description>
-      <enclosure url="null/2026-11-24-Lab21-seats.png" length="333955" type="image/png"/>
-      <pubDate>Tue, 15 Dec 2026 20:00:29 +0100</pubDate>
-      <dc:date>2026-12-15T20:00:29.23657838+01:00</dc:date>
-    </item>
-    <item>
-      <title>Opinion Poll by Lab21 for Il Riformista, 18–24 November 2026 – Voting Intentions</title>
-      <link>null/2026-11-24-Lab21.html</link>
-      <description><![CDATA[Voting intentions for the European Parliament<br/>Opinion poll by Lab21 for Il Riformista, 18–24 November 2026<br/>Details on null/2026-11-24-Lab21.html<br/><img src="null/2026-11-24-Lab21.png"/>]]></description>
-      <enclosure url="null/2026-11-24-Lab21.png" length="420915" type="image/png"/>
-      <pubDate>Tue, 15 Dec 2026 20:00:29 +0100</pubDate>
-      <dc:date>2026-12-15T20:00:29.23657838+01:00</dc:date>
     </item>
   </channel>
 </rss>
